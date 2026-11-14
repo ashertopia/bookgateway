@@ -206,6 +206,9 @@ def swap_house_ad(html: str, which: str) -> tuple[str, bool]:
 def patch_listing(path: Path) -> dict:
     html = path.read_text(encoding="utf-8")
     orig = html
+    # Redirect stubs (meta refresh) are not real pages: no ads.
+    if 'http-equiv="refresh"' in html[:600]:
+        return {"wrote": False, "house_which": choose_house_for_listing(path)}
     changed = {}
     html, c = ensure_adsense_script(html)
     changed["script"] = c
@@ -257,6 +260,10 @@ def patch_post(path: Path, reviews_by_slug: dict) -> dict:
     html = path.read_text(encoding="utf-8")
     orig = html
     slug = path.stem
+    # Thin posts are marked noindex by tools/patch_head.py and carry no AdSense
+    # (ads on pages with almost no content are a policy risk): leave them alone.
+    if '<meta name="robots" content="noindex' in html:
+        return {"wrote": False, "house_which": "kd", "cats": [], "script": False, "sidebar": False}
     cats = extract_post_cats(html)
     title = extract_post_title(html)
     if not cats and slug in reviews_by_slug:

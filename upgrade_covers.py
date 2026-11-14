@@ -184,7 +184,8 @@ def upgrade_ol_to_amazon(covers, meta, reviews) -> tuple[int, int]:
     for r in reviews:
         slug = r["slug"]
         entry = covers.get(slug) or {}
-        if entry.get("non_book") or is_non_book(slug, r.get("categories", [])):
+        # cover_locked: locked by hand, never auto-fill (it does not mean non-book)
+        if entry.get("non_book") or entry.get("cover_locked") or is_non_book(slug, r.get("categories", [])):
             continue
         if not is_ol_cover(entry.get("cover")):
             continue
@@ -228,7 +229,8 @@ def fill_missing_amazon_first(covers, meta, reviews) -> tuple[int, int]:
     for r in reviews:
         slug = r["slug"]
         entry = covers.get(slug) or {}
-        if entry.get("non_book") or is_non_book(slug, r.get("categories", [])):
+        # cover_locked: locked by hand, never auto-fill (it does not mean non-book)
+        if entry.get("non_book") or entry.get("cover_locked") or is_non_book(slug, r.get("categories", [])):
             continue
         if entry.get("cover"):
             continue
@@ -334,6 +336,7 @@ def main():
         1
         for r in reviews
         if not (covers.get(r["slug"]) or {}).get("non_book")
+        and not (covers.get(r["slug"]) or {}).get("cover_locked")
         and not is_non_book(r["slug"], r.get("categories", []))
         and not (covers.get(r["slug"]) or {}).get("cover")
     )
@@ -362,6 +365,7 @@ def main():
         1
         for r in reviews
         if not (covers.get(r["slug"]) or {}).get("non_book")
+        and not (covers.get(r["slug"]) or {}).get("cover_locked")
         and not is_non_book(r["slug"], r.get("categories", []))
         and not (covers.get(r["slug"]) or {}).get("cover")
     )

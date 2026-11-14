@@ -84,21 +84,21 @@
   "4159": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
   "4570": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
   "4764": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -119,14 +119,14 @@
   "6606": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
   "6612": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -376,7 +376,7 @@
   "a-rush-of-wings": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -460,7 +460,7 @@
   "abhorsen-the-abhorsen-trilogy-by-garth-nix": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -537,7 +537,7 @@
   "all-fall-down-by-ally-carter": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -1187,7 +1187,7 @@
   "bad-radio-the-emergent-earth-by-michael-langlois": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -1355,7 +1355,7 @@
   "beyond-the-valley-of-thorns": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -1390,7 +1390,7 @@
   "black-eyed-susans": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -1458,11 +1458,11 @@
     "cover_source": "amazon_asin"
   },
   "brad-the-impaler-by-sating": {
-    "cover": "https://aethonbooks.com/wp-content/uploads/sites/7/2025/10/81z6S6-RvL.jpg",
+    "cover": "/assets/covers/brad-the-impaler-by-sating.jpg",
     "amazon": "https://www.amazon.com/dp/B0CNQHLZ7F/?tag=bookgateway02-20",
     "isbn13": null,
     "isbn10": null,
-    "cover_source": "aethon_publisher"
+    "cover_source": "publisher_site_local"
   },
   "brain-in-love": {
     "cover": "https://covers.openlibrary.org/b/id/14666035-L.jpg",
@@ -1528,7 +1528,7 @@
   "camp-club-girls-sydneys-d-c-discovery-by-jean-fischer": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -1550,7 +1550,7 @@
   "candlewax": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -1591,7 +1591,7 @@
   "casting-shadows": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -1689,7 +1689,7 @@
   "chuggie": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -1710,7 +1710,7 @@
   "circumnavigated-fairyland": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -1864,7 +1864,7 @@
   "crossed": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -1900,7 +1900,7 @@
   "dark-hills-divide": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -2025,7 +2025,7 @@
   "destiny-binds": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -2317,7 +2317,7 @@
   "exposure-by-askew-and-helmes": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -2760,7 +2760,7 @@
   "gods-eye-2": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -2957,7 +2957,7 @@
   "hatteras-girl": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -3102,7 +3102,7 @@
   "hot-x": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -3116,7 +3116,7 @@
   "how-to-slay-a-dragon": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -3224,7 +3224,7 @@
   "if-i-could-ask-god-anything": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -3322,7 +3322,7 @@
   "infected-by-littlefield": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -3725,7 +3725,7 @@
   "lies-beneath": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -3745,7 +3745,7 @@
   "lirael-the-abhorsen-trilogy-by-garth-nix": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -3850,7 +3850,7 @@
   "louder-than-words": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -3949,7 +3949,7 @@
   "make-a-difference": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -4025,7 +4025,7 @@
   "matched-by-ally-condie": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -4163,7 +4163,7 @@
   "much-ado-about-magic": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -4210,7 +4210,7 @@
   "mystery-at-discovery-lake": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -4350,7 +4350,7 @@
   "ninja-versus-pirate-featuring-zombies": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -4553,7 +4553,7 @@
   "other-worlds-than-these": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -4712,7 +4712,7 @@
   "poison": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -4745,7 +4745,7 @@
   "prepare-to-die-2": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -4786,7 +4786,7 @@
   "progeny1": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -5196,14 +5196,14 @@
   "sabriel-the-abhorsen-trilogy-by-garth-nix": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
   "sacramento-surprise": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -5314,7 +5314,7 @@
   "she-walks-in-beauty": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -5363,7 +5363,7 @@
   "sir-quinlan": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -5377,7 +5377,7 @@
   "sir-rowan": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -5419,7 +5419,7 @@
   "sketchy-behavior": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -5433,7 +5433,7 @@
   "skyfall": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -5513,7 +5513,7 @@
   "soundless-by-mead": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -5652,7 +5652,7 @@
   "stargazer": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -5667,7 +5667,7 @@
   "starters": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -5845,7 +5845,7 @@
   "tempestuous": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -5948,7 +5948,7 @@
   "the-battle-of-verril-the-book-of-deacon-3-by-joseph-lallo": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -5988,7 +5988,7 @@
   "the-book-of-deacon-by-joseph-lallo": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -6247,7 +6247,7 @@
   "the-girl-who-wouldnt-die": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -6281,7 +6281,7 @@
   "the-great-convergence-the-book-of-deacon-volume-2-by-joseph-lallo": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -6697,7 +6697,7 @@
   "the-silvered": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -6897,7 +6897,7 @@
   "the-voyage-of-lucy-p-simmons": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -6939,7 +6939,7 @@
   "the-woodcutter-by-kate-danley": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -7072,7 +7072,7 @@
   "transcendence": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -7372,7 +7372,7 @@
   "walking-ghost-phase": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -7386,7 +7386,7 @@
   "waterfall": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },
@@ -7560,7 +7560,7 @@
   "wolf-gift": {
     "cover": null,
     "amazon": null,
-    "non_book": true,
+    "cover_locked": true,
     "isbn13": null,
     "isbn10": null
   },

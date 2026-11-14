@@ -150,6 +150,7 @@ def main():
         if entry.get("cover")
         and not entry.get("isbn10")
         and not entry.get("non_book")
+        and not entry.get("cover_locked")  # locked by hand: do not auto-fill
     ]
     total = len(candidates)
     print(f"Candidates to backfill: {total}")
@@ -207,6 +208,7 @@ def main():
         and v.get("cover")
         and not v.get("isbn10")
         and not v.get("non_book")
+        and not v.get("cover_locked")
     )
     print(f"\nFinished.")
     print(f"  Covers: {c_total}  |  ISBN-10s: {i_total}  |  Direct /dp/ links: {dp_total}")

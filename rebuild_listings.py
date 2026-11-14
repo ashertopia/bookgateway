@@ -1,5 +1,12 @@
 """Hide games/movies/giveaways from main feed + book genre listings; build category/other*.html."""
-import json,re,os,glob
+import json,re,os,glob,sys
+# ONE-OFF MIGRATION, already applied. It builds category/other*.html from the
+# games/movies/giveaway cards it finds in the main feed and then removes them
+# from the feed, so a second run finds none and would leave category/other
+# empty. Day-to-day listing upkeep is tools/rebuild_categories.py.
+if os.path.exists('category/other.html') and '--force' not in sys.argv:
+    sys.exit('rebuild_listings.py is a one-off migration that has already been applied; running it again '
+             'would empty category/other*.html.\nUse: python3 tools/rebuild_categories.py   (see README.md)')
 r=json.load(open('reviews.json'))
 O={'Video Games','Movie','Movies & Entertainment','Asher Boys','Board Games','Giveaway','Family Fun'}
 OTHER={e['slug'] for e in r if (set(e['categories'])&O or 'giveaway' in e['title'].lower()) and 'booky' not in (e['slug']+e['title']).lower()}
@@ -49,7 +56,7 @@ def write(base,d,files,pre,cards,templates):
     # leftover pages: redirect, keep URL live
     for f in files[N:]:
         tgt=pagelink(base,pre,N)
-        open(f,'w').write(f'<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={tgt}"><link rel="canonical" href="{tgt}"><title>BookGateway</title></head><body><a href="{tgt}">Continue</a></body></html>')
+        open(f,'w').write(f'<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={tgt}"><link rel="canonical" href="https://bookgateway.com/{d+'/' if d else ''}{tgt}"><title>BookGateway</title></head><body><a href="{tgt}">Continue</a></body></html>')
     return N
 stats={}
 # main feed

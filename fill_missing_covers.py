@@ -647,6 +647,9 @@ def main():
         slug = r["slug"]
         cats = r.get("categories", [])
         entry = covers.get(slug) or {}
+        # cover_locked = "a human rejected the automatic match, do not auto-fill"; it does not mean non-book.
+        if entry.get("cover_locked"):
+            continue
         if entry.get("non_book") or is_non_book(slug, cats):
             if not entry.get("non_book"):
                 covers[slug] = {
@@ -671,7 +674,7 @@ def main():
     for review in candidates:
         slug = review["slug"]
         entry = migrate_entry(covers.get(slug) or {})
-        if entry.get("cover") or entry.get("non_book"):
+        if entry.get("cover") or entry.get("non_book") or entry.get("cover_locked"):
             continue
 
         m = meta.get(slug) or {}
@@ -826,6 +829,7 @@ def main():
         1
         for r in reviews
         if not (covers.get(r["slug"]) or {}).get("non_book")
+        and not (covers.get(r["slug"]) or {}).get("cover_locked")
         and not is_non_book(r["slug"], r.get("categories", []))
         and not (covers.get(r["slug"]) or {}).get("cover")
     )

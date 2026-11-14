@@ -130,7 +130,7 @@ nav a[aria-current=page] { color: #fff; box-shadow: inset 0 -2px 0 var(--red); }
 .card-body { padding: 14px 16px 16px; display: flex; flex-direction: column; flex: 1; }
 
 /* Category tag — small, all-caps, red */
-.card-cats { font-size: 0.65rem; color: var(--red); text-transform: uppercase; letter-spacing: 0.9px; font-weight: 700; margin-bottom: 6px; }
+.card-cats { font-size: 0.75rem; color: var(--red); text-transform: uppercase; letter-spacing: 0.9px; font-weight: 700; margin-bottom: 6px; }
 .card-cats a { color: var(--red); }
 .card-cats a:hover { text-decoration: underline; }
 
@@ -150,7 +150,7 @@ nav a[aria-current=page] { color: #fff; box-shadow: inset 0 -2px 0 var(--red); }
 
 /* Footer */
 .card-footer { margin-top: auto; display: flex; align-items: center; justify-content: space-between; }
-.read-more { font-size: 0.74rem; color: var(--red); font-weight: 600; letter-spacing: 0.2px; }
+.read-more { font-size: 0.75rem; color: var(--red); font-weight: 600; letter-spacing: 0.2px; }
 .read-more:hover { text-decoration: underline; }
 .card-date { font-size: 0.7rem; color: var(--ink-soft); }
 
@@ -207,7 +207,7 @@ nav a[aria-current=page] { color: #fff; box-shadow: inset 0 -2px 0 var(--red); }
 .sidebar-box ul li:last-child { border-bottom: none; }
 .sidebar-box ul li a { display: flex; justify-content: space-between; align-items: center; padding: 9px 16px; font-size: 0.83rem; color: var(--ink-mid); transition: background 0.1s; }
 .sidebar-box ul li a:hover { background: var(--bg); color: var(--red); text-decoration: none; }
-.cat-count { font-size: 0.72rem; color: #aaa; background: var(--bg); padding: 1px 7px; border-radius: 10px; }
+.cat-count { font-size: 0.75rem; color: #595959; background: var(--bg); padding: 1px 7px; border-radius: 10px; }
 
 /* More like this (review pages) */
 .related-list { list-style: none; }
@@ -221,12 +221,17 @@ nav a[aria-current=page] { color: #fff; box-shadow: inset 0 -2px 0 var(--red); }
 
 /* Compact genre pills */
 .genre-pills { display: flex; flex-wrap: wrap; gap: 8px; padding: 14px 16px 16px; }
-.genre-pills a { display: inline-block; font-size: 0.76rem; line-height: 1.2; color: var(--ink-mid); background: var(--bg); border: 1px solid var(--rule); border-radius: 999px; padding: 6px 11px; white-space: nowrap; }
+.genre-pills a { display: inline-flex; align-items: center; min-height: 44px; font-size: 0.8rem; line-height: 1.2; color: var(--ink-mid); background: var(--bg); border: 1px solid var(--rule); border-radius: 999px; padding: 6px 14px; white-space: nowrap; }
 .genre-pills a:hover { color: var(--red); border-color: var(--red); text-decoration: none; }
 
 /* Ad unit */
 .ad-unit { background: var(--card-bg); border: 1px solid var(--rule); border-radius: var(--radius); padding: 16px; text-align: center; margin-bottom: 20px; min-height: 280px; display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--ink-soft); font-size: 0.78rem; }
-.ad-unit-label { font-size: 0.6rem; text-transform: uppercase; letter-spacing: 1.5px; color: #bbb; margin-bottom: 8px; }
+.ad-unit-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.5px; color: #6b6b6b; margin-bottom: 8px; }
+/* An AdSense slot that did not fill: hide the empty slot, and where the browser
+   supports :has() the whole bordered box with its label too. Kept as two rules so
+   a browser without :has() still applies the first one (it then shows the box as before). */
+ins.adsbygoogle[data-ad-status="unfilled"] { display: none !important; }
+.ad-unit:has(ins.adsbygoogle[data-ad-status="unfilled"]) { display: none; }
 
 /* ── Category header ─────────────────────────────────────────── */
 .cat-header { background: var(--card-bg); border-radius: var(--radius); padding: 18px 22px; margin-bottom: 20px; border: 1px solid var(--rule); border-left: 4px solid var(--red); }
@@ -235,7 +240,7 @@ nav a[aria-current=page] { color: #fff; box-shadow: inset 0 -2px 0 var(--red); }
 
 /* ── Pagination ──────────────────────────────────────────────── */
 .pagination { text-align: center; padding: 24px 0 4px; }
-.pagination a, .pagination span { display: inline-block; padding: 6px 13px; margin: 0 2px; border: 1px solid var(--rule); border-radius: 4px; font-size: 0.83rem; }
+.pagination a, .pagination span { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 6px 14px; margin: 0 2px; border: 1px solid var(--rule); border-radius: 4px; font-size: 0.83rem; }
 .pagination a { color: var(--red); background: white; transition: all 0.12s; }
 .pagination a:hover { background: var(--red); color: white; text-decoration: none; border-color: var(--red); }
 .pagination .current { background: var(--red); color: white; border-color: var(--red); font-weight: 700; }
@@ -245,7 +250,7 @@ footer { background: #111; color: rgba(255,255,255,0.45); padding: 24px 20px; ma
 .footer-inner { max-width: var(--max-w); margin: 0 auto; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
 footer a { color: rgba(255,255,255,0.65); }
 footer a:hover { color: white; text-decoration: none; }
-.affiliate-footer { font-size: 0.7rem; font-style: italic; color: rgba(255,255,255,0.3); }
+.affiliate-footer { font-size: 0.8rem; font-style: normal; color: rgba(255,255,255,0.78); }
 
 /* ── Mobile ──────────────────────────────────────────────────── */
 @media (max-width: 960px) {
@@ -280,6 +285,18 @@ footer a:hover { color: white; text-decoration: none; }
 .hero-brand { display: inline-flex; align-items: baseline; gap: 0; margin-bottom: 8px; }
 .hero-book    { font-family: Georgia,'Times New Roman',serif; font-size: 2.4rem; font-weight: normal; color: #ffffff; letter-spacing: -0.5px; }
 .hero-gateway { font-family: Georgia,'Times New Roman',serif; font-size: 2.4rem; font-style: italic; color: #e05555; letter-spacing: -0.5px; }
+/* The hero brand is the home page <h1>; keep it looking exactly like the old <div>. */
+h1.hero-brand { font-size: 1rem; font-weight: normal; }
+/* "Latest reviews, page N" heading on page-N listings */
+h1.section-label { font-size: 0.75rem; }
+
+/* ── Genre index (genres.html) and 404 page ── */
+.genre-index { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; align-items: start; }
+.genre-index .sidebar-box { margin-bottom: 0; }
+.genre-index .sidebar-box h2 { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: var(--ink); padding: 12px 16px 10px; border-bottom: 1px solid var(--rule); }
+.genre-index .sidebar-box ul li a { min-height: 44px; }
+.notfound p { margin: 0 0 14px; color: var(--ink-mid); }
+.notfound .genre-pills { padding: 0; }
 
 /* ── Critiquito 10/30: even card heights, video tiles, touch ── */
 .card-title { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.6em; }

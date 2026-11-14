@@ -1,10 +1,26 @@
 #!/usr/bin/env python3
 """
-BookGateway cover generator v3.
+BookGateway cover generator v4.  NEEDS NETWORK (Google Books, Open Library).
 - Separate passes: covers first, then ISBNs for already-covered books
 - Exponential backoff on rate limits
 - Saves every 10 books
 - No heredoc issues — called directly from workflow
+
+Safety rules (v4) — this script only ever FILLS GAPS:
+- Curated entries are never touched: anything with `asin`, `cover_source`,
+  a direct `/dp/` Amazon link, or a manual flag (`cover_locked`, `manual`,
+  `non_book`, `youtube_id`, `media_kind`).  See is_protected().
+- Other entries are merged key by key: only keys that are missing/empty are
+  filled, extra keys are kept, and an existing `/dp/` link is never replaced
+  by a search link.  See merge_entry().
+- A Google Books / Open Library hit is only accepted when its author list
+  contains the last name of the author in the review title.
+- `cover_locked: true` means "do not auto-fill this entry" (a human rejected
+  the automatic match).  It does NOT mean the post is not a book; `non_book`
+  is reserved for posts that really are not books.
+
+Usage: python3 generate_covers.py [--dry-run]
+  --dry-run  do all lookups but do not write covers.json; prints what would change.
 """
 import json, time, re, sys
 from urllib.request import urlopen, Request
@@ -63,15 +79,73 @@ def fetch_json(url, retries=3):
             time.sleep(2)
     return None
 
-def google_books(query):
-    """Return (cover, isbn13, isbn10)."""
+MANUAL_FLAGS = ("cover_locked", "manual", "non_book", "youtube_id", "media_kind")
+
+def is_protected(entry):
+    """True for curated entries that the generator must leave exactly as they are."""
+    if not entry:
+        return False
+    if entry.get("asin") or entry.get("cover_source"):
+        return True
+    if "/dp/" in (entry.get("amazon") or ""):
+        return True
+    return any(entry.get(flag) for flag in MANUAL_FLAGS)
+
+def merge_entry(entry, cover, isbn13, isbn10, title):
+    """Fill only the missing keys of `entry` in place. Returns True if anything changed.
+
+    Existing values and unknown extra keys are kept. The Amazon link is set when
+    missing, upgraded from a search link to /dp/ when an ISBN-10 is now known, and
+    never downgraded from /dp/ to a search link.
+    """
+    before = dict(entry)
+    for key, value in (("cover", cover), ("isbn13", isbn13), ("isbn10", isbn10)):
+        if not entry.get(key):
+            entry[key] = value if value else entry.get(key)
+    current = entry.get("amazon") or ""
+    candidate = amazon_url(entry.get("isbn10"), entry.get("isbn13"), title)
+    if not current:
+        entry["amazon"] = candidate
+    elif "/dp/" not in current and "/dp/" in candidate:
+        entry["amazon"] = candidate
+    return entry != before
+
+def norm_name(s):
+    """Lower-case, strip accents/punctuation: 'Stanisław Lem' -> 'stanislaw lem'."""
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s or "")
+    s = "".join(ch for ch in s if not unicodedata.combining(ch)).lower().replace("ł", "l")
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+NAME_SUFFIXES = {"jr", "sr", "ii", "iii", "iv", "phd", "md", "dr"}
+
+def author_matches(expected, candidates):
+    """True when the last name of any expected author appears in the candidate authors.
+
+    `expected` is the author text from the review title (may be 'A and B' or
+    'A, B'); `candidates` is the list of author names the API returned.
+    No expected author or no candidate authors -> no match (we cannot verify).
+    """
+    have = " " + norm_name(" ".join(candidates or [])) + " "
+    if not have.strip():
+        return False
+    for person in re.split(r"\s*(?:,|&|\band\b|\bwith\b)\s*", expected or ""):
+        words = [w for w in norm_name(person).split() if w not in NAME_SUFFIXES]
+        if words and len(words[-1]) > 1 and f" {words[-1]} " in have:
+            return True
+    return False
+
+def google_books(query, author=""):
+    """Return (cover, isbn13, isbn10). With `author`, only hits by that author count."""
     params = urlencode({"q": query, "maxResults": "3",
-                        "fields": "items(volumeInfo(imageLinks,industryIdentifiers))"})
+                        "fields": "items(volumeInfo(authors,imageLinks,industryIdentifiers))"})
     data = fetch_json(f"https://www.googleapis.com/books/v1/volumes?{params}")
     if not data or "items" not in data:
         return None, None, None
     for item in data["items"]:
         vi = item.get("volumeInfo", {})
+        if author and not author_matches(author, vi.get("authors")):
+            continue
         il = vi.get("imageLinks", {})
         src = il.get("thumbnail") or il.get("smallThumbnail")
         isbn13 = isbn10 = None
@@ -87,11 +161,13 @@ def google_books(query):
 
 def open_library(title, author=""):
     """Return (cover, isbn13, isbn10)."""
-    params = {"title": title, "limit": "3", "fields": "cover_i,isbn"}
+    params = {"title": title, "limit": "3", "fields": "cover_i,isbn,author_name"}
     if author: params["author"] = author
     data = fetch_json("https://openlibrary.org/search.json?" + urlencode(params))
     if not data: return None, None, None
     for doc in data.get("docs", []):
+        if author and not author_matches(author, doc.get("author_name")):
+            continue
         cover = f"https://covers.openlibrary.org/b/id/{doc['cover_i']}-M.jpg" if doc.get("cover_i") else None
         isbn13 = isbn10 = None
         for isbn in doc.get("isbn", []):
@@ -107,15 +183,19 @@ def save(covers):
         json.dump(covers, f, indent=2, ensure_ascii=False)
 
 def main():
+    dry_run = "--dry-run" in sys.argv
     reviews = json.load(open(REVIEWS_FILE, encoding="utf-8"))
     try:
         covers = json.load(open(COVERS_FILE, encoding="utf-8"))
     except Exception:
         covers = {}
 
+    import copy
+    original = copy.deepcopy(covers)
+
     # Migrate old entries: add isbn10/isbn13 keys if missing
     for slug, v in covers.items():
-        if v and not v.get("non_book"):
+        if v and not is_protected(v):
             if "isbn10" not in v: v["isbn10"] = None
             if "isbn13" not in v: v["isbn13"] = v.pop("isbn", None)
 
@@ -128,9 +208,15 @@ def main():
         cats  = review.get("categories", [])
         entry = covers.get(slug, {}) or {}
 
-        # Mark non-books
+        # Curated or manually flagged entry: never touch it.
+        if is_protected(entry):
+            skipped += 1
+            continue
+
+        # Mark non-books — only when there is no entry yet. An existing entry
+        # (e.g. one with "non_book": false set on purpose) is left alone.
         if is_non_book(slug, cats):
-            if not entry.get("non_book"):
+            if not entry:
                 covers[slug] = {"cover": None, "isbn13": None, "isbn10": None,
                                 "amazon": None, "non_book": True}
             continue
@@ -154,7 +240,7 @@ def main():
         # ── PASS 1: find cover if missing ────────────────────────────────────
         if not has_cover:
             # Title+author only — never accept title-only matches (wrong covers)
-            c, i13, i10 = google_books(f"{book_title} {author}".strip()) if author else (None, None, None)
+            c, i13, i10 = google_books(f"{book_title} {author}".strip(), author) if author else (None, None, None)
             time.sleep(DELAY)
             if not c and author:
                 c, i13, i10 = open_library(book_title, author)
@@ -169,8 +255,12 @@ def main():
                 print(f"[{i+1}/{total}] ✗ no cover  {title[:55]}")
 
         # ── PASS 2: find ISBN for already-covered books ───────────────────────
+        # A hit is only accepted when its author matches the review title's
+        # author; with no author in the title we cannot verify, so we skip.
+        elif not has_isbn and not author:
+            print(f"[{i+1}/{total}] - no author in title, isbn lookup skipped  {title[:40]}")
         elif not has_isbn:
-            _, i13, i10 = google_books(f"{book_title} {author}".strip())
+            _, i13, i10 = google_books(f"{book_title} {author}".strip(), author)
             time.sleep(DELAY)
             if not i10:
                 _, i13, i10 = open_library(book_title, author)
@@ -182,21 +272,26 @@ def main():
             else:
                 print(f"[{i+1}/{total}] - no isbn  {title[:55]}")
 
-        covers[slug] = {
-            "cover":  cover,
-            "isbn13": isbn13,
-            "isbn10": isbn10,
-            "amazon": amazon_url(isbn10, isbn13, title),
-        }
+        # Merge: fill missing keys only, keep everything else (see merge_entry).
+        merged = dict(entry)
+        merge_entry(merged, cover, isbn13, isbn10, title)
+        covers[slug] = merged
 
         # Save every 10
-        if (i + 1) % 10 == 0:
+        if (i + 1) % 10 == 0 and not dry_run:
             save(covers)
             c_total  = sum(1 for v in covers.values() if v and v.get("cover"))
             i_total  = sum(1 for v in covers.values() if v and v.get("isbn10"))
             print(f"  → checkpoint: {c_total} covers, {i_total} isbn10s")
 
-    save(covers)
+    changed = sorted(s for s in covers if covers[s] != original.get(s))
+    print(f"\nEntries changed: {len(changed)}")
+    for s in changed[:50]:
+        print(f"  {s}: {original.get(s)} -> {covers[s]}")
+    if dry_run:
+        print("Dry run: covers.json not written.")
+    elif changed:
+        save(covers)
     c_total = sum(1 for v in covers.values() if v and v.get("cover"))
     i_total = sum(1 for v in covers.values() if v and v.get("isbn10"))
     dp_total = sum(1 for v in covers.values()

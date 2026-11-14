@@ -1,9 +1,11 @@
 name: Generate Book Covers
 
+# Manual runs only. The weekly `schedule:` trigger (cron '0 8 * * 0') was
+# removed: an unattended run could rewrite hand-curated covers.json entries
+# (ASINs, /dp/ links) and commit straight to main, which deploys the site.
+# Run it from the Actions tab when new reviews need covers, then check the diff.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '0 8 * * 0'
 
 jobs:
   generate:

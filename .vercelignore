@@ -1,0 +1,14 @@
+# Files Vercel should not upload or serve. The site is the static files in the
+# repo root; everything below is tooling or working data.
+# covers.json IS fetched by every page at runtime and must stay served.
+# reviews.json is not fetched by any page, but stays served in case anything
+# outside this repo reads it.
+*.py
+__pycache__/
+tools/
+social_queue/
+social_posted.json
+audit_cleared.json
+book_meta.json
+README.md
+.github/

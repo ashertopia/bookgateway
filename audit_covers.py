@@ -135,7 +135,8 @@ def main():
     # Collect candidates: has cover or isbn, not non_book
     candidates = []
     for slug, entry in covers.items():
-        if not entry or entry.get("non_book"):
+        # cover_locked = "a human rejected the automatic match, do not auto-fill"; it does not mean non-book.
+        if not entry or entry.get("non_book") or entry.get("cover_locked"):
             continue
         if entry.get("cover") or entry.get("isbn10") or entry.get("isbn13"):
             candidates.append(slug)

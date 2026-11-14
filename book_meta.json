@@ -3852,7 +3852,7 @@
     "slug": "hot-buttons-series-by-odell"
   },
   "hot-x": {
-    "title": "Hot X:Algebra Exposed",
+    "title": "Hot X: Algebra Exposed",
     "author": "Danica McKellar",
     "publisher": null,
     "series": null,
@@ -8065,7 +8065,7 @@
   },
   "the-last-christian-by-david-gregory": {
     "title": "The Last Christian",
-    "author": "Lori Stilger",
+    "author": "David Gregory",
     "publisher": null,
     "series": null,
     "date": null,
@@ -9637,5 +9637,158 @@
     "date": "December 2017",
     "source": "html_bib",
     "slug": "youre-gonna-love-me-by-hatcher"
+  },
+  "a-small-town-in-southern-illvaria-by-acaswell": {
+    "title": "A Small Town in Southern Illvaria",
+    "author": "Acaswell",
+    "publisher": null,
+    "series": null,
+    "date": null,
+    "source": "reviews_json",
+    "slug": "a-small-town-in-southern-illvaria-by-acaswell"
+  },
+  "adult-children-of-alcoholics-by-woititz": {
+    "title": "Adult Children of Alcoholics",
+    "author": "Janet G. Woititz",
+    "publisher": null,
+    "series": null,
+    "date": null,
+    "source": "reviews_json",
+    "slug": "adult-children-of-alcoholics-by-woititz"
+  },
+  "brad-the-impaler-by-sating": {
+    "title": "Brad the Impaler",
+    "author": "Paul Sating",
+    "publisher": null,
+    "series": null,
+    "date": null,
+    "source": "reviews_json",
+    "slug": "brad-the-impaler-by-sating"
+  },
+  "contend-by-mitchell": {
+    "title": "Contend",
+    "author": "Philip Anthony Mitchell",
+    "publisher": null,
+    "series": null,
+    "date": null,
+    "source": "reviews_json",
+    "slug": "contend-by-mitchell"
+  },
+  "dangerous-calling-by-tripp": {
+    "title": "Dangerous Calling",
+    "author": "Paul David Tripp",
+    "publisher": null,
+    "series": null,
+    "date": null,
+    "source": "reviews_json",
+    "slug": "dangerous-calling-by-tripp"
+  },
+  "discount-dan-by-hunter": {
+    "title": "Discount Dan",
+    "author": "James A. Hunter",
+    "publisher": null,
+    "series": null,
+    "date": null,
+    "source": "reviews_json",
+    "slug": "discount-dan-by-hunter"
+  },
+  "hinds-feet-on-high-places-by-hurnard": {
+    "title": "Hinds’ Feet on High Places",
+    "author": "Hannah Hurnard",
+    "publisher": null,
+    "series": null,
+    "date": null,
+    "source": "reviews_json",
+    "slug": "hinds-feet-on-high-places-by-hurnard"
+  },
+  "john-dies-at-the-end-by-wong": {
+    "title": "John Dies at the End",
+    "author": "David Wong",
+    "publisher": null,
+    "series": null,
+    "date": null,
+    "source": "reviews_json",
+    "slug": "john-dies-at-the-end-by-wong"
+  },
+  "leadership-and-emotional-sabotage-by-rigney": {
+    "title": "Leadership and Emotional Sabotage",
+    "author": "Joe Rigney",
+    "publisher": null,
+    "series": null,
+    "date": null,
+    "source": "reviews_json",
+    "slug": "leadership-and-emotional-sabotage-by-rigney"
+  },
+  "level-one-god-2-by-scott": {
+    "title": "Level One God 2",
+    "author": "Zachary Scott",
+    "publisher": null,
+    "series": null,
+    "date": null,
+    "source": "reviews_json",
+    "slug": "level-one-god-2-by-scott"
+  },
+  "level-one-god-3-by-scott": {
+    "title": "Level One God 3",
+    "author": "Zachary Scott",
+    "publisher": null,
+    "series": null,
+    "date": null,
+    "source": "reviews_json",
+    "slug": "level-one-god-3-by-scott"
+  },
+  "level-one-god-by-scott": {
+    "title": "Level One God",
+    "author": "Zachary Scott",
+    "publisher": null,
+    "series": null,
+    "date": null,
+    "source": "reviews_json",
+    "slug": "level-one-god-by-scott"
+  },
+  "mage-tank-1-4-by-cornman": {
+    "title": "Mage Tank 1-4",
+    "author": "Cornman",
+    "publisher": null,
+    "series": null,
+    "date": null,
+    "source": "reviews_json",
+    "slug": "mage-tank-1-4-by-cornman"
+  },
+  "project-hail-mary-by-weir": {
+    "title": "Project Hail Mary",
+    "author": "Andy Weir",
+    "publisher": null,
+    "series": null,
+    "date": null,
+    "source": "reviews_json",
+    "slug": "project-hail-mary-by-weir"
+  },
+  "starter-zone-survivor-by-senna": {
+    "title": "Starter Zone Survivor",
+    "author": "Senna",
+    "publisher": null,
+    "series": null,
+    "date": null,
+    "source": "reviews_json",
+    "slug": "starter-zone-survivor-by-senna"
+  },
+  "the-freedom-of-self-forgetfulness-by-keller": {
+    "title": "The Freedom of Self-Forgetfulness",
+    "author": "Timothy Keller",
+    "publisher": null,
+    "series": null,
+    "date": null,
+    "source": "reviews_json",
+    "slug": "the-freedom-of-self-forgetfulness-by-keller"
+  },
+  "this-book-is-full-of-spiders-by-wong": {
+    "title": "This Book Is Full of Spiders",
+    "author": "David Wong",
+    "publisher": null,
+    "series": null,
+    "date": null,
+    "source": "reviews_json",
+    "slug": "this-book-is-full-of-spiders-by-wong"
   }
 }
