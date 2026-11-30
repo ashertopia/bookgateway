@@ -5656,6 +5656,14 @@
     "isbn13": null,
     "isbn10": null
   },
+  "start-menu-new-game-by-play": {
+    "cover": "/assets/covers/start-menu-new-game-by-play.jpg",
+    "amazon": "https://www.amazon.com/dp/B0D1GR5TV5/?tag=bookgateway02-20",
+    "isbn13": "9798333514059",
+    "isbn10": null,
+    "asin": "B0D1GR5TV5",
+    "cover_source": "aethon_publisher_local"
+  },
   "starter-zone-survivor-by-senna": {
     "cover": "/assets/covers/starter-zone-survivor-by-senna.jpg",
     "amazon": "https://www.amazon.com/dp/B0H5NQP7VZ/?tag=bookgateway02-20",
