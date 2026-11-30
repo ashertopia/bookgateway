@@ -2243,11 +2243,12 @@
     "isbn10": null
   },
   "enhancer-by-kane": {
-    "cover": "https://images-na.ssl-images-amazon.com/images/P/B07T1FQ1CK.01.LZZZZZZZ.jpg",
+    "cover": "/assets/covers/enhancer-by-kane.jpg",
     "isbn10": null,
     "isbn13": null,
-    "amazon": "https://www.amazon.com/dp/B07T1FQ1CK/?tag=bookgateway02-20",
-    "cover_source": "amazon_asin"
+    "amazon": "https://www.amazon.com/dp/B07DDFNCBM/?tag=bookgateway02-20",
+    "asin": "B07DDFNCBM",
+    "cover_source": "amazon_official_book1_local"
   },
   "escape-to-the-hiding": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1589976932.01.LZZZZZZZ.jpg",
