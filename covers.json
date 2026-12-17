@@ -7641,5 +7641,13 @@
     "isbn10": null,
     "asin": "B0F8BZS58X",
     "cover_source": "amazon_official_book4_kindle_local"
+  },
+  "dungeon-life-5-by-khenal": {
+    "cover": "/assets/covers/dungeon-life-5-by-khenal.jpg",
+    "amazon": "https://www.amazon.com/dp/B0HJ6S2KZ8/?tag=bookgateway02-20",
+    "isbn13": "9798347027163",
+    "isbn10": null,
+    "asin": "B0HJ6S2KZ8",
+    "cover_source": "amazon_official_book5_kindle_local"
   }
 }
