@@ -288,3 +288,23 @@ footer a:hover { color: white; text-decoration: none; }
 .card-type { font-size: 0.78rem; color: var(--ink-soft); margin-bottom: 6px; }
 .review-card.is-video .card-cover { aspect-ratio: 16 / 9; }
 @media (hover: none) { .review-card:hover { transform: none; } }
+
+/* ── Homepage search (search.js) ─────────────────────────────── */
+.site-search { display: flex; max-width: 560px; margin-top: 16px; }
+.site-search input { flex: 1; min-width: 0; height: 46px; padding: 0 14px; font: inherit; font-size: 1rem; color: var(--ink); background: #fff; border: 0; border-radius: var(--radius-sm) 0 0 var(--radius-sm); -webkit-appearance: none; appearance: none; }
+.site-search button { height: 46px; padding: 0 20px; font: inherit; font-size: 0.92rem; font-weight: 600; color: #fff; background: var(--red); border: 0; border-radius: 0 var(--radius-sm) var(--radius-sm) 0; cursor: pointer; }
+.site-search button:hover { background: var(--red-dark); }
+.site-search input:focus-visible, .site-search button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+/* While searching, results take the place of Latest Reviews and its page links */
+.main.is-searching > :not(.search-panel) { display: none; }
+.search-panel .section-label { letter-spacing: 0.3px; text-transform: none; font-size: 0.95rem; margin-bottom: 8px; }
+.search-panel .section-label span { min-width: 0; overflow-wrap: anywhere; }
+.search-clear { font: inherit; font-size: 0.85rem; color: var(--red); background: none; border: 0; padding: 8px 0; margin-bottom: 8px; cursor: pointer; }
+.search-clear:hover { text-decoration: underline; }
+.search-note { color: var(--ink-mid); font-size: 0.95rem; padding: 8px 0 24px; }
+.search-more { display: block; margin: 24px auto 4px; padding: 11px 26px; font: inherit; font-size: 0.9rem; font-weight: 600; color: var(--red); background: #fff; border: 1px solid var(--rule); border-radius: var(--radius-sm); cursor: pointer; }
+.search-more:hover { color: #fff; background: var(--red); border-color: var(--red); }
+.search-panel [hidden] { display: none; }
+.card-cover.no-cover { display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #1a1a2e 0%, #2d2d4e 100%); }
+.card-cover.no-cover span { font-size: 1rem; }
+@media (max-width: 720px) { .site-search { max-width: none; margin-top: 12px; } }
