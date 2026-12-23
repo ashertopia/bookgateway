@@ -144,7 +144,7 @@
 
     var cats = el('div', 'card-cats');
     r.categories.slice(0, 2).forEach(function (name, i) {
-      if (i) cats.appendChild(document.createTextNode(', '));
+      if (i) cats.appendChild(document.createTextNode(' \u2022 '));
       var l = el('a', '', name);
       l.href = 'category/' + name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.html';
       cats.appendChild(l);
