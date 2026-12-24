@@ -690,7 +690,7 @@
     "youtube_id": "UL1EmAtWFi4"
   },
   "asher-boys-play-80-days": {
-    "cover": "https://img.youtube.com/vi/XOGyVO-uUVg/hqdefault.jpg",
+    "cover": null,
     "amazon": null,
     "non_book": true,
     "isbn13": null,
@@ -898,7 +898,7 @@
     "youtube_id": "UnXe5l-AD64"
   },
   "asher-boys-pokemon-go-august-2017": {
-    "cover": "https://img.youtube.com/vi/dJsMMqoMp8U/hqdefault.jpg",
+    "cover": null,
     "amazon": null,
     "non_book": true,
     "isbn13": null,
@@ -906,7 +906,7 @@
     "youtube_id": "dJsMMqoMp8U"
   },
   "asher-boys-pokemon-go-july-11-2017": {
-    "cover": "https://img.youtube.com/vi/bROuNaD1oKs/hqdefault.jpg",
+    "cover": null,
     "amazon": null,
     "non_book": true,
     "isbn13": null,
@@ -914,7 +914,7 @@
     "youtube_id": "bROuNaD1oKs"
   },
   "asher-boys-pokemon-go-july-24-2017": {
-    "cover": "https://img.youtube.com/vi/iLii8QDSeJg/hqdefault.jpg",
+    "cover": null,
     "amazon": null,
     "non_book": true,
     "isbn13": null,
@@ -930,7 +930,7 @@
     "youtube_id": "FvEaOBRQLLE"
   },
   "asher-boys-pokemon-go-spring-2017": {
-    "cover": "https://img.youtube.com/vi/ParOHbTfndo/hqdefault.jpg",
+    "cover": null,
     "amazon": null,
     "non_book": true,
     "isbn13": null,
@@ -1533,7 +1533,7 @@
     "isbn10": null
   },
   "candace-patton-qa-video-wizardworld-comic-con-nashville": {
-    "cover": "https://img.youtube.com/vi/0gcX037w3Z0/hqdefault.jpg",
+    "cover": null,
     "amazon": null,
     "non_book": true,
     "isbn13": null,
@@ -1941,8 +1941,8 @@
     "asin": "154204586X"
   },
   "david-trotter": {
-    "cover": null,
-    "amazon": null,
+    "cover": "https://images-na.ssl-images-amazon.com/images/P/1935798014.01.LZZZZZZZ.jpg",
+    "amazon": "https://www.amazon.com/dp/1935798014/?tag=bookgateway02-20",
     "non_book": true,
     "isbn13": null,
     "isbn10": null
@@ -2158,7 +2158,7 @@
     "cover_source": "amazon_cdn"
   },
   "dukes-of-hazzard-reunion-qa-video-wizardworld-comic-con-nashville": {
-    "cover": "https://img.youtube.com/vi/kPd1r0MWyZk/hqdefault.jpg",
+    "cover": null,
     "amazon": null,
     "non_book": true,
     "isbn13": null,
@@ -2430,7 +2430,7 @@
     "cover_source": "amazon_cdn"
   },
   "firefly-w-staite-baldwin-qa-video-wizardworld-comic-con-nashville": {
-    "cover": "https://img.youtube.com/vi/ZX7t1MLBq-g/hqdefault.jpg",
+    "cover": null,
     "amazon": null,
     "non_book": true,
     "isbn13": null,
@@ -3195,11 +3195,11 @@
     "isbn10": "0545642744"
   },
   "i-choose-you-today-31-choices-to-make-love-last-by-dearmond": {
-    "cover": "https://images-na.ssl-images-amazon.com/images/P/1426787960.01.LZZZZZZZ.jpg",
+    "cover": "/assets/covers/i-choose-you-today-31-choices-to-make-love-last-by-dearmond.jpg",
     "amazon": "https://www.amazon.com/dp/1426787960/?tag=bookgateway02-20",
     "isbn13": "9781426787966",
     "isbn10": "1426787960",
-    "cover_source": "amazon_cdn"
+    "cover_source": "local_official"
   },
   "i-love-gods-green-earth-by-michael-caroline-carroll": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1414331797.01.LZZZZZZZ.jpg",
@@ -3460,11 +3460,11 @@
     "cover_source": "amazon_cdn"
   },
   "jesus-is-the-question-by-copenhaver": {
-    "cover": "https://images-na.ssl-images-amazon.com/images/P/1426755147.01.LZZZZZZZ.jpg",
+    "cover": "/assets/covers/jesus-is-the-question-by-copenhaver.jpg",
     "amazon": "https://www.amazon.com/dp/1426755147/?tag=bookgateway02-20",
     "isbn13": "9781426755149",
     "isbn10": "1426755147",
-    "cover_source": "amazon_cdn"
+    "cover_source": "local_official"
   },
   "jesus-nothing-everything": {
     "cover": "https://covers.openlibrary.org/b/id/7010464-M.jpg",
@@ -5739,7 +5739,7 @@
     "cover_source": "amazon_cdn"
   },
   "strong-female-characters-panel-video-wizardworld-comic-con-nashville": {
-    "cover": "https://img.youtube.com/vi/Wqklc3myuRI/hqdefault.jpg",
+    "cover": null,
     "amazon": null,
     "non_book": true,
     "isbn13": null,
@@ -6911,11 +6911,11 @@
     "isbn10": null
   },
   "the-war-room-by-tristar-and-faithstep-films": {
-    "cover": null,
+    "cover": "/assets/covers/the-war-room-by-tristar-and-faithstep-films.jpg",
     "amazon": "https://www.amazon.com/dp/B0DVBL912R/?tag=bookgateway02-20",
     "isbn13": null,
     "isbn10": null,
-    "cover_source": "amazon_asin"
+    "cover_source": "local_official"
   },
   "the-whipping-club": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0984553177.01.LZZZZZZZ.jpg",
@@ -7494,11 +7494,11 @@
     "cover_source": "amazon_cdn"
   },
   "wildest-dreams-by-kade": {
-    "cover": null,
+    "cover": "/assets/covers/wildest-dreams-by-kade.jpg",
     "amazon": "https://www.amazon.com/dp/B07HJGDXKZ/?tag=bookgateway02-20",
     "isbn13": null,
     "isbn10": null,
-    "cover_source": null,
+    "cover_source": "local_official",
     "non_book": false
   },
   "will-save-galaxy-food-croshaw": {
@@ -7601,7 +7601,7 @@
     "isbn10": "1481167367"
   },
   "wwes-roman-reigns-qa-video-wizardworld-comic-con-nashville": {
-    "cover": "https://img.youtube.com/vi/IIL4E50CoUg/hqdefault.jpg",
+    "cover": null,
     "amazon": null,
     "non_book": true,
     "isbn13": null,
