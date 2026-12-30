@@ -21,11 +21,12 @@
     "cover_source": "amazon_cdn"
   },
   "17x23-showcase-1": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/17x23-showcase-1.jpg",
+    "amazon": "https://www.amazon.com/dp/1907704426/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1907704426",
+    "cover_source": "amazon"
   },
   "2011-booky": {
     "cover": null,
@@ -1169,11 +1170,12 @@
     "cover_source": "amazon_asin"
   },
   "audrey-bunny-giveaway": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/audrey-bunny-giveaway.jpg",
+    "amazon": "https://www.amazon.com/dp/1433680459/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1433680459",
+    "cover_source": "amazon"
   },
   "avenged": {
     "cover": "https://covers.openlibrary.org/b/id/7580226-M.jpg",
@@ -1716,7 +1718,7 @@
   },
   "chuggie": {
     "cover": "/assets/covers/chuggie.jpg",
-    "amazon": null,
+    "amazon": "https://www.amazon.com/dp/B0CF1JRS1Y/?tag=bookgateway02-20",
     "non_book": false,
     "isbn13": null,
     "isbn10": null,
@@ -4612,11 +4614,12 @@
     "cover_source": "amazon_cdn"
   },
   "one-way-love-giveaway": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/one-way-love-giveaway.jpg",
+    "amazon": "https://www.amazon.com/dp/1941555497/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1941555497",
+    "cover_source": "amazon"
   },
   "oops": {
     "cover": "/assets/covers/oops.jpg",
@@ -5257,12 +5260,13 @@
     "cover_source": "amazon_cdn"
   },
   "rufus-and-ryan-giveaway": {
-    "cover": null,
-    "amazon": null,
+    "cover": "/assets/covers/rufus-and-ryan-giveaway.jpg",
+    "amazon": "https://www.amazon.com/dp/0824919033/?tag=bookgateway02-20",
     "isbn13": null,
-    "isbn10": null,
-    "non_book": true,
-    "media_kind": "giveaway"
+    "isbn10": "0824919033",
+    "non_book": false,
+    "media_kind": "giveaway",
+    "cover_source": "amazon"
   },
   "rufus-and-ryan-go-to-church-by-bostrom-and-thornburgh": {
     "cover": "/assets/covers/rufus-and-ryan-go-to-church-by-bostrom-and-thornburgh.jpg",
@@ -6334,11 +6338,12 @@
     "cover_source": "audit-2026-12-30"
   },
   "the-first-christmas-night-and-giveaway": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/the-first-christmas-night-and-giveaway.jpg",
+    "amazon": "https://www.amazon.com/dp/0824956532/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "0824956532",
+    "cover_source": "amazon"
   },
   "the-freedom-of-self-forgetfulness-by-keller": {
     "cover": "/assets/covers/the-freedom-of-self-forgetfulness-by-keller.jpg",
@@ -6582,11 +6587,12 @@
     "cover_source": "amazon_cdn"
   },
   "the-marriage-youve-always-wanted-giveaway": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/the-marriage-youve-always-wanted-giveaway.jpg",
+    "amazon": "https://www.amazon.com/dp/0802472974/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "0802472974",
+    "cover_source": "amazon"
   },
   "the-memory-jar": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0310335116.01.LZZZZZZZ.jpg",
