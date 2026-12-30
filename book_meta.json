@@ -6345,7 +6345,7 @@
     "slug": "review-saving-cicadas"
   },
   "review-sense-and-sensiblity-insight-edition": {
-    "title": "Sense and Sensiblity Insight Edition",
+    "title": "Sense and Sensibility Insight Edition",
     "author": "Jane Austen",
     "publisher": null,
     "series": null,
@@ -6613,15 +6613,6 @@
     "date": null,
     "source": "card_title",
     "slug": "sense-and-sensibility-insight-edition-by-jane-austen"
-  },
-  "shades-of-morning-by-marlo-schalesky-2": {
-    "title": "Shades of Morning",
-    "author": "Marlo Schalesky",
-    "publisher": null,
-    "series": null,
-    "date": null,
-    "source": "card_title",
-    "slug": "shades-of-morning-by-marlo-schalesky-2"
   },
   "shades-of-morning-by-marlo-schalesky": {
     "title": "Shades of Morning",
@@ -7703,15 +7694,6 @@
     "source": "card_title",
     "slug": "the-dopple-ganger-chronicles-the-secret-of-indigo-moon-by-g-p-taylor"
   },
-  "the-dressmaker2": {
-    "title": "The Dressmaker",
-    "author": "Posie Graeme-Evans",
-    "publisher": "Atria",
-    "series": null,
-    "date": "October 2010",
-    "source": "html_bib",
-    "slug": "the-dressmaker2"
-  },
   "the-eastern-stars": {
     "title": "The Eastern Stars",
     "author": "Mark Kurlansky",
@@ -8386,15 +8368,6 @@
     "date": "April 2012",
     "source": "html_bib",
     "slug": "the-secret-life-of-a-fool"
-  },
-  "the-secret-of-indigo-moon-by-g-p-taylor-2": {
-    "title": "The Secret of Indigo Moon",
-    "author": "G.P. Taylor",
-    "publisher": null,
-    "series": null,
-    "date": null,
-    "source": "card_title",
-    "slug": "the-secret-of-indigo-moon-by-g-p-taylor-2"
   },
   "the-secret-of-indigo-moon-by-g-p-taylor": {
     "title": "The Secret of Indigo Moon",
@@ -9637,5 +9610,12 @@
     "date": "December 2017",
     "source": "html_bib",
     "slug": "youre-gonna-love-me-by-hatcher"
+  },
+  "contend-by-mitchell": {
+    "title": "Contend: Standing Boldly for Biblical Truth While Winning the War Within",
+    "author": "Philip Anthony Mitchell",
+    "publisher": "Thomas Nelson",
+    "date": "2026",
+    "source": "manual"
   }
 }

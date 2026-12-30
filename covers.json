@@ -82,25 +82,31 @@
     "cover_source": "amazon_cdn"
   },
   "4159": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/4159.jpg",
+    "amazon": "https://www.amazon.com/dp/B00IQGKEUQ/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B00IQGKEUQ"
   },
   "4570": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/4570.jpg",
+    "amazon": "https://www.amazon.com/dp/B00B85M2S4/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B00B85M2S4"
   },
   "4764": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/4764.jpg",
+    "amazon": "https://www.amazon.com/dp/B004GB1XCI/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B004GB1XCI"
   },
   "5-conversations": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1415867348.01.LZZZZZZZ.jpg",
@@ -117,25 +123,29 @@
     "cover_source": "amazon_cdn"
   },
   "6606": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/6606.jpg",
+    "amazon": "https://www.amazon.com/dp/1503950514/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1503950514",
+    "cover_source": "audit-2026-12-30"
   },
   "6612": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/6612.jpg",
+    "amazon": "https://www.amazon.com/dp/B00UF72AB0/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B00UF72AB0"
   },
   "6617": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/6617.jpg",
+    "amazon": "https://www.amazon.com/dp/1634091205/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1634091205",
+    "cover_source": "audit-2026-12-30"
   },
   "7-secrets-to-an-awesome-marriage-by-kimberling-phd": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0692498273.01.LZZZZZZZ.jpg",
@@ -173,10 +183,12 @@
     "cover_source": "amazon_cdn"
   },
   "a-beautiful-truth-by-mcadams": {
-    "cover": "https://covers.openlibrary.org/b/id/11594192-L.jpg",
-    "amazon": "https://www.amazon.com/dp/1616953160/?tag=bookgateway02-20",
+    "cover": "/assets/covers/a-beautiful-truth-by-mcadams.jpg",
+    "amazon": "https://www.amazon.com/dp/B00C0ALGHO/?tag=bookgateway02-20",
     "isbn13": "9781616953164",
-    "isbn10": "1616953160"
+    "isbn10": "1616953160",
+    "cover_source": "audit-2026-12-30",
+    "asin": "B00C0ALGHO"
   },
   "a-bride-for-keeps-by-melissa-jagears": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0764211684.01.LZZZZZZZ.jpg",
@@ -200,11 +212,11 @@
     "cover_source": "amazon_cdn"
   },
   "a-chance-in-the-world": {
-    "cover": "https://images-na.ssl-images-amazon.com/images/P/1613750714.01.LZZZZZZZ.jpg",
-    "amazon": "https://www.amazon.com/dp/1613750714/?tag=bookgateway02-20",
+    "cover": "/assets/covers/a-chance-in-the-world.jpg",
+    "amazon": "https://www.amazon.com/dp/1595554165/?tag=bookgateway02-20",
     "isbn13": "9781613750711",
-    "isbn10": "1613750714",
-    "cover_source": "amazon_cdn"
+    "isbn10": "1595554165",
+    "cover_source": "audit-2026-12-30"
   },
   "a-christmas-gift-for-rose-by-tricia-goyer": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0310336783.01.LZZZZZZZ.jpg",
@@ -256,10 +268,11 @@
     "cover_source": "amazon_asin"
   },
   "a-home-at-trails-end-by-melody-carlson": {
-    "cover": "https://covers.openlibrary.org/b/id/8119464-M.jpg",
-    "amazon": "https://www.amazon.com/dp/0736948767/?tag=bookgateway02-20",
+    "cover": "/assets/covers/a-home-at-trails-end-by-melody-carlson.jpg",
+    "amazon": "https://www.amazon.com/dp/0736948759/?tag=bookgateway02-20",
     "isbn13": "9780736948760",
-    "isbn10": "0736948767"
+    "isbn10": "0736948759",
+    "cover_source": "audit-2026-12-30"
   },
   "a-home-in-drayton-valley": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1611735459.01.LZZZZZZZ.jpg",
@@ -374,17 +387,19 @@
     "cover_source": "amazon_cdn"
   },
   "a-rush-of-wings": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/a-rush-of-wings.jpg",
+    "amazon": "https://www.amazon.com/dp/0764208454/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "0764208454",
+    "cover_source": "audit-2026-12-30"
   },
   "a-season-for-tending": {
-    "cover": "https://covers.openlibrary.org/b/id/9833954-M.jpg",
-    "amazon": "https://www.amazon.com/dp/0307730034/?tag=bookgateway02-20",
+    "cover": "/assets/covers/a-season-for-tending.jpg",
+    "amazon": "https://www.amazon.com/dp/0307730026/?tag=bookgateway02-20",
     "isbn13": "9780307730039",
-    "isbn10": "0307730034"
+    "isbn10": "0307730026",
+    "cover_source": "audit-2026-12-30"
   },
   "a-season-of-tending": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/B007REKL1A.01.LZZZZZZZ.jpg",
@@ -458,11 +473,13 @@
     "cover_source": "amazon_cdn"
   },
   "abhorsen-the-abhorsen-trilogy-by-garth-nix": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/abhorsen-the-abhorsen-trilogy-by-garth-nix.jpg",
+    "amazon": "https://www.amazon.com/dp/B000HDWW06/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B000HDWW06"
   },
   "abolition-man-b-lewis": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0805420479.01.LZZZZZZZ.jpg",
@@ -535,11 +552,12 @@
     "cover_source": "amazon_cdn"
   },
   "all-fall-down-by-ally-carter": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/all-fall-down-by-ally-carter.jpg",
+    "amazon": "https://www.amazon.com/dp/0545654807/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "0545654807",
+    "cover_source": "audit-2026-12-30"
   },
   "all-for-a-story-by-allison-pittman": {
     "cover": "https://covers.openlibrary.org/b/id/8179502-M.jpg",
@@ -1185,11 +1203,13 @@
     "cover_source": "amazon_cdn"
   },
   "bad-radio-the-emergent-earth-by-michael-langlois": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/bad-radio-the-emergent-earth-by-michael-langlois.jpg",
+    "amazon": "https://www.amazon.com/dp/B005IHANGG/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B005IHANGG"
   },
   "band-of-sisters": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1410454126.01.LZZZZZZZ.jpg",
@@ -1278,10 +1298,11 @@
     "cover_source": "amazon_cdn"
   },
   "befriend-by-sauls": {
-    "cover": "https://covers.openlibrary.org/b/id/8893957-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1496418328/?tag=bookgateway02-20",
+    "cover": "/assets/covers/befriend-by-sauls.jpg",
+    "amazon": "https://www.amazon.com/dp/1496400941/?tag=bookgateway02-20",
     "isbn13": "9781496418326",
-    "isbn10": "1496418328"
+    "isbn10": "1496400941",
+    "cover_source": "audit-2026-12-30"
   },
   "beguiled-by-deeanne-gist-and-j-mark-bertrand": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0764206281.01.LZZZZZZZ.jpg",
@@ -1353,11 +1374,12 @@
     "cover_source": "amazon_cdn"
   },
   "beyond-the-valley-of-thorns": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/beyond-the-valley-of-thorns.jpg",
+    "amazon": "https://www.amazon.com/dp/1542325609/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1542325609",
+    "cover_source": "audit-2026-12-30"
   },
   "biblical-hebrew-by-alef-press": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0988173867.01.LZZZZZZZ.jpg",
@@ -1388,11 +1410,12 @@
     "cover_source": "amazon_cdn"
   },
   "black-eyed-susans": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/black-eyed-susans.jpg",
+    "amazon": "https://www.amazon.com/dp/9400507151/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "9400507151",
+    "cover_source": "audit-2026-12-30"
   },
   "black-guard-smith": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1781855625.01.LZZZZZZZ.jpg",
@@ -1526,11 +1549,12 @@
     "isbn10": "1418519588"
   },
   "camp-club-girls-sydneys-d-c-discovery-by-jean-fischer": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/camp-club-girls-sydneys-d-c-discovery-by-jean-fischer.jpg",
+    "amazon": "https://www.amazon.com/dp/1602602689/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1602602689",
+    "cover_source": "audit-2026-12-30"
   },
   "candace-patton-qa-video-wizardworld-comic-con-nashville": {
     "cover": null,
@@ -1548,11 +1572,13 @@
     "cover_source": "amazon_cdn"
   },
   "candlewax": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/candlewax.jpg",
+    "amazon": "https://www.amazon.com/dp/B007OLU19S/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B007OLU19S"
   },
   "cant-wait-willow": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0824956486.01.LZZZZZZZ.jpg",
@@ -1589,11 +1615,12 @@
     "cover_source": "amazon_cdn"
   },
   "casting-shadows": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/casting-shadows.jpg",
+    "amazon": "https://www.amazon.com/dp/1937593843/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1937593843",
+    "cover_source": "audit-2026-12-30"
   },
   "castle-on-the-rise-by-cambron": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0718095499.01.LZZZZZZZ.jpg",
@@ -1646,10 +1673,11 @@
     "cover_source": "amazon_asin"
   },
   "chasing-francis-by-ian-morgan-cron": {
-    "cover": "https://covers.openlibrary.org/b/id/831832-M.jpg",
-    "amazon": "https://www.amazon.com/dp/0310336708/?tag=bookgateway02-20",
+    "cover": "/assets/covers/chasing-francis-by-ian-morgan-cron.jpg",
+    "amazon": "https://www.amazon.com/dp/0310371910/?tag=bookgateway02-20",
     "isbn13": "9780310336709",
-    "isbn10": "0310336708"
+    "isbn10": "0310371910",
+    "cover_source": "audit-2026-12-30"
   },
   "child-of-mine-by-david-beverly-lewis": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0764212540.01.LZZZZZZZ.jpg",
@@ -1687,11 +1715,12 @@
     "cover_source": "amazon_cdn"
   },
   "chuggie": {
-    "cover": null,
+    "cover": "/assets/covers/chuggie.jpg",
     "amazon": null,
-    "non_book": true,
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30"
   },
   "cinco-de-mayo-by-michael-j-martineck": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1894063392.01.LZZZZZZZ.jpg",
@@ -1708,11 +1737,12 @@
     "cover_source": "amazon_cdn"
   },
   "circumnavigated-fairyland": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/circumnavigated-fairyland.jpg",
+    "amazon": "https://www.amazon.com/dp/1250010195/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1250010195",
+    "cover_source": "audit-2026-12-30"
   },
   "city-on-our-knees": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0764208659.01.LZZZZZZZ.jpg",
@@ -1862,11 +1892,12 @@
     "cover_source": "amazon_asin"
   },
   "crossed": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/crossed.jpg",
+    "amazon": "https://www.amazon.com/dp/0142421715/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "0142421715",
+    "cover_source": "audit-2026-12-30"
   },
   "dance-with-dragons": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0002247399.01.LZZZZZZZ.jpg",
@@ -1898,11 +1929,12 @@
     "cover_source": "amazon_cdn"
   },
   "dark-hills-divide": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/dark-hills-divide.jpg",
+    "amazon": "https://www.amazon.com/dp/1541363906/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1541363906",
+    "cover_source": "audit-2026-12-30"
   },
   "darkness-becomes-her": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/144240924X.01.LZZZZZZZ.jpg",
@@ -2003,10 +2035,12 @@
     "isbn10": null
   },
   "dejah-thoris": {
-    "cover": "https://images-na.ssl-images-amazon.com/images/P/1606903632.01.LZZZZZZZ.jpg",
-    "amazon": "https://www.amazon.com/dp/1606903632/?tag=bookgateway02-20",
+    "cover": "/assets/covers/dejah-thoris.jpg",
+    "amazon": "https://www.amazon.com/dp/B01D5JV664/?tag=bookgateway02-20",
     "isbn13": "9781606903636",
-    "isbn10": "1606903632"
+    "isbn10": "1606903632",
+    "cover_source": "audit-2026-12-30",
+    "asin": "B01D5JV664"
   },
   "delayed-justice-by-putnam": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0785217916.01.LZZZZZZZ.jpg",
@@ -2023,11 +2057,13 @@
     "cover_source": "amazon_cdn"
   },
   "destiny-binds": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/destiny-binds.jpg",
+    "amazon": "https://www.amazon.com/dp/B004QOAHLI/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B004QOAHLI"
   },
   "devastator-11-otaku": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1942099002.01.LZZZZZZZ.jpg",
@@ -2145,10 +2181,12 @@
     "cover_source": "amazon_asin"
   },
   "dressmaker": {
-    "cover": "https://covers.openlibrary.org/b/id/6608058-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1458795977/?tag=bookgateway02-20",
+    "cover": "/assets/covers/dressmaker.jpg",
+    "amazon": "https://www.amazon.com/dp/B003UYUP0I/?tag=bookgateway02-20",
     "isbn13": "9781458795977",
-    "isbn10": "1458795977"
+    "isbn10": "1458795977",
+    "cover_source": "audit-2026-12-30",
+    "asin": "B003UYUP0I"
   },
   "dug-down-deep": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1601423713.01.LZZZZZZZ.jpg",
@@ -2173,11 +2211,12 @@
     "cover_source": "amazon_cdn"
   },
   "earth-unaware": {
-    "cover": "https://images-na.ssl-images-amazon.com/images/P/1427221545.01.LZZZZZZZ.jpg",
-    "amazon": "https://www.amazon.com/dp/1427221545/?tag=bookgateway02-20",
+    "cover": "/assets/covers/earth-unaware.jpg",
+    "amazon": "https://www.amazon.com/dp/B008M21BWO/?tag=bookgateway02-20",
     "isbn13": "9781427221544",
     "isbn10": "1427221545",
-    "cover_source": "amazon_cdn"
+    "cover_source": "audit-2026-12-30",
+    "asin": "B008M21BWO"
   },
   "ebb-tide": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1404349499.01.LZZZZZZZ.jpg",
@@ -2262,7 +2301,7 @@
     "amazon": "https://www.amazon.com/dp/1433548410/?tag=bookgateway02-20",
     "isbn13": "9781433548413",
     "isbn10": "1433548410",
-    "cover_source": "amazon_cdn_local",
+    "cover_source": "audit-2026-12-30",
     "asin": "1433548410"
   },
   "eternally-bound-by-davies": {
@@ -2294,11 +2333,13 @@
     "cover_source": "amazon_cdn"
   },
   "exhale-by-plumb": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/exhale-by-plumb.jpg",
+    "amazon": "https://www.amazon.com/dp/B00V0F0T3M/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B00V0F0T3M"
   },
   "expats": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1410448339.01.LZZZZZZZ.jpg",
@@ -2316,17 +2357,20 @@
     "media_kind": "dvd"
   },
   "exposure-by-askew-and-helmes": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/exposure-by-askew-and-helmes.jpg",
+    "amazon": "https://www.amazon.com/dp/B00E2RNFUE/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B00E2RNFUE"
   },
   "fahrenheit-451-by-bradbury": {
-    "cover": "https://covers.openlibrary.org/b/id/12993656-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1607511665/?tag=bookgateway02-20",
+    "cover": "/assets/covers/fahrenheit-451-by-bradbury.jpg",
+    "amazon": "https://www.amazon.com/dp/1451673310/?tag=bookgateway02-20",
     "isbn13": "9781607511663",
-    "isbn10": "1607511665"
+    "isbn10": "1451673310",
+    "cover_source": "audit-2026-12-30"
   },
   "faith-of-my-fathers": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0310253268.01.LZZZZZZZ.jpg",
@@ -2585,11 +2629,11 @@
     "cover_source": "amazon_cdn"
   },
   "front-and-center": {
-    "cover": "https://images-na.ssl-images-amazon.com/images/P/0307583244.01.LZZZZZZZ.jpg",
-    "amazon": "https://www.amazon.com/dp/0307583244/?tag=bookgateway02-20",
+    "cover": "/assets/covers/front-and-center.jpg",
+    "amazon": "https://www.amazon.com/dp/0547403054/?tag=bookgateway02-20",
     "isbn13": "9780307583246",
-    "isbn10": "0307583244",
-    "cover_source": "amazon_cdn"
+    "isbn10": "0547403054",
+    "cover_source": "audit-2026-12-30"
   },
   "full-steam-ahead-by-karen-witemeyer": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1410470555.01.LZZZZZZZ.jpg",
@@ -2613,12 +2657,14 @@
     "cover_source": "amazon_cdn"
   },
   "galaxy-buck-mission-to-sector-9": {
-    "cover": null,
-    "amazon": "https://www.amazon.com/s?k=Galaxy%20Buck%3A%20the%20Mission%20to%20Sector%209%20Phil%20Vischer&tag=bookgateway02-20",
+    "cover": "/assets/covers/galaxy-buck-mission-to-sector-9.jpg",
+    "amazon": "https://www.amazon.com/dp/B0G37HJH3B/?tag=bookgateway02-20",
     "isbn13": null,
     "isbn10": null,
     "non_book": true,
-    "media_kind": "dvd"
+    "media_kind": "dvd",
+    "cover_source": "audit-2026-12-30",
+    "asin": "B0G37HJH3B"
   },
   "galaxys-most-wanted-by-kloepfer-and-edwards": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0062231022.01.LZZZZZZZ.jpg",
@@ -2713,17 +2759,20 @@
     "cover_source": "amazon_cdn"
   },
   "glory-song-redman-answer-camp": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/glory-song-redman-answer-camp.jpg",
+    "amazon": "https://www.amazon.com/dp/B0748NDP2L/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B0748NDP2L"
   },
   "glow": {
-    "cover": "https://covers.openlibrary.org/b/id/6891632-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1429998423/?tag=bookgateway02-20",
+    "cover": "/assets/covers/glow.jpg",
+    "amazon": "https://www.amazon.com/dp/0312590563/?tag=bookgateway02-20",
     "isbn13": "9781429998420",
-    "isbn10": "1429998423"
+    "isbn10": "0312590563",
+    "cover_source": "audit-2026-12-30"
   },
   "god-and-dog": {
     "cover": "https://covers.openlibrary.org/b/id/6592463-L.jpg",
@@ -2759,11 +2808,12 @@
     "cover_source": "amazon_cdn"
   },
   "gods-eye-2": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/gods-eye-2.jpg",
+    "amazon": "https://www.amazon.com/dp/0979951089/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "0979951089",
+    "cover_source": "audit-2026-12-30"
   },
   "gods-not-dead-2": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/149641361X.01.LZZZZZZZ.jpg",
@@ -2773,10 +2823,12 @@
     "cover_source": "amazon_asin"
   },
   "gods-not-dead-by": {
-    "cover": "https://covers.openlibrary.org/b/id/7277265-M.jpg",
-    "amazon": "https://www.amazon.com/dp/0718037073/?tag=bookgateway02-20",
+    "cover": "/assets/covers/gods-not-dead-by.jpg",
+    "amazon": "https://www.amazon.com/dp/B01BRV0I1G/?tag=bookgateway02-20",
     "isbn13": "9780718037079",
-    "isbn10": "0718037073"
+    "isbn10": "0718037073",
+    "cover_source": "audit-2026-12-30",
+    "asin": "B01BRV0I1G"
   },
   "godzilla": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1613770332.01.LZZZZZZZ.jpg",
@@ -2894,10 +2946,12 @@
     "cover_source": "amazon_cdn"
   },
   "hacked": {
-    "cover": "https://covers.openlibrary.org/b/id/1984286-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1593270879/?tag=bookgateway02-20",
+    "cover": "/assets/covers/hacked.jpg",
+    "amazon": "https://www.amazon.com/dp/B0G2BVT6QM/?tag=bookgateway02-20",
     "isbn13": "9781593270872",
-    "isbn10": "1593270879"
+    "isbn10": "1593270879",
+    "cover_source": "audit-2026-12-30",
+    "asin": "B0G2BVT6QM"
   },
   "hades": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0732289904.01.LZZZZZZZ.jpg",
@@ -2914,10 +2968,11 @@
     "cover_source": "amazon_cdn"
   },
   "hannahs-hope": {
-    "cover": "https://covers.openlibrary.org/b/id/831793-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1600065481/?tag=bookgateway02-20",
+    "cover": "/assets/covers/hannahs-hope.jpg",
+    "amazon": "https://www.amazon.com/dp/1576836541/?tag=bookgateway02-20",
     "isbn13": "9781600065484",
-    "isbn10": "1600065481"
+    "isbn10": "1576836541",
+    "cover_source": "audit-2026-12-30"
   },
   "happiness-1-oshimi": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1632363631.01.LZZZZZZZ.jpg",
@@ -2956,11 +3011,13 @@
     "cover_source": "amazon_cdn"
   },
   "hatteras-girl": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/hatteras-girl.jpg",
+    "amazon": "https://www.amazon.com/dp/B00B5JKLO0/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B00B5JKLO0"
   },
   "hawaiian-crosswinds": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0802437508.01.LZZZZZZZ.jpg",
@@ -3101,11 +3158,12 @@
     "isbn10": "0825442443"
   },
   "hot-x": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/hot-x.jpg",
+    "amazon": "https://www.amazon.com/dp/1594630704/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1594630704",
+    "cover_source": "audit-2026-12-30"
   },
   "how-to-behave-at-a-tea-party-by-rosenberg-and-ross": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0062279262.01.LZZZZZZZ.jpg",
@@ -3115,11 +3173,12 @@
     "cover_source": "amazon_cdn"
   },
   "how-to-slay-a-dragon": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/how-to-slay-a-dragon.jpg",
+    "amazon": "https://www.amazon.com/dp/1611940060/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1611940060",
+    "cover_source": "audit-2026-12-30"
   },
   "hug-machine-by-campbell": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1442459352.01.LZZZZZZZ.jpg",
@@ -3189,10 +3248,11 @@
     "isbn10": "0552106410"
   },
   "i-am-princess-x-by-priest": {
-    "cover": "https://covers.openlibrary.org/b/id/8497818-M.jpg",
-    "amazon": "https://www.amazon.com/dp/0545642744/?tag=bookgateway02-20",
+    "cover": "/assets/covers/i-am-princess-x-by-priest.jpg",
+    "amazon": "https://www.amazon.com/dp/0545907314/?tag=bookgateway02-20",
     "isbn13": "9780545642743",
-    "isbn10": "0545642744"
+    "isbn10": "0545907314",
+    "cover_source": "audit-2026-12-30"
   },
   "i-choose-you-today-31-choices-to-make-love-last-by-dearmond": {
     "cover": "/assets/covers/i-choose-you-today-31-choices-to-make-love-last-by-dearmond.jpg",
@@ -3223,11 +3283,12 @@
     "media_kind": "movie"
   },
   "if-i-could-ask-god-anything": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/if-i-could-ask-god-anything.jpg",
+    "amazon": "https://www.amazon.com/dp/1400316022/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1400316022",
+    "cover_source": "audit-2026-12-30"
   },
   "if-i-run-by-blackstock": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1410487385.01.LZZZZZZZ.jpg",
@@ -3321,11 +3382,13 @@
     "cover_source": "amazon_cdn"
   },
   "infected-by-littlefield": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/infected-by-littlefield.jpg",
+    "amazon": "https://www.amazon.com/dp/B00LRIRBIS/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B00LRIRBIS"
   },
   "internet-is-a-playground": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1585428817.01.LZZZZZZZ.jpg",
@@ -3467,10 +3530,11 @@
     "cover_source": "local_official"
   },
   "jesus-nothing-everything": {
-    "cover": "https://covers.openlibrary.org/b/id/7010464-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1433534487/?tag=bookgateway02-20",
+    "cover": "/assets/covers/jesus-nothing-everything.jpg",
+    "amazon": "https://www.amazon.com/dp/1941555438/?tag=bookgateway02-20",
     "isbn13": "9781433534485",
-    "isbn10": "1433534487"
+    "isbn10": "1941555438",
+    "cover_source": "audit-2026-12-30"
   },
   "jesus-today-by-young-fortner": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0718034694.01.LZZZZZZZ.jpg",
@@ -3558,10 +3622,12 @@
     "cover_source": "amazon_cdn"
   },
   "kidnapped": {
-    "cover": "https://covers.openlibrary.org/b/id/8267822-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1775414191/?tag=bookgateway02-20",
+    "cover": "/assets/covers/kidnapped.jpg",
+    "amazon": "https://www.amazon.com/dp/B085RV51JQ/?tag=bookgateway02-20",
     "isbn13": "9781775414193",
-    "isbn10": "1775414191"
+    "isbn10": "1775414191",
+    "cover_source": "audit-2026-12-30",
+    "asin": "B085RV51JQ"
   },
   "kings-faith-movie-and-giveaway": {
     "cover": null,
@@ -3686,18 +3752,20 @@
   },
   "legends-by-scudiere": {
     "cover": "/assets/covers/legends-by-scudiere.jpg",
-    "amazon": "https://www.amazon.com/s?k=Legends+Landa+Landa+Aellai+Scudiere&tag=bookgateway02-20",
+    "amazon": "https://www.amazon.com/s?k=Legends+Landa+Landa+and+the+Aellai+Scudiere&tag=bookgateway02-20",
     "isbn13": "9798215587041",
     "isbn10": null,
     "cover_source": "author_site_local",
     "asin": null
   },
   "let-it-be-jesus-by-christy-nockels": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/let-it-be-jesus-by-christy-nockels.jpg",
+    "amazon": "https://www.amazon.com/dp/B00U905QDC/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B00U905QDC"
   },
   "level-one-god-2-by-scott": {
     "cover": "/assets/covers/level-one-god-2-by-scott.jpg",
@@ -3724,11 +3792,13 @@
     "cover_source": "amazon_cdn_local"
   },
   "lies-beneath": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/lies-beneath.jpg",
+    "amazon": "https://www.amazon.com/dp/B0CG2FB95G/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B0CG2FB95G"
   },
   "life-with-lily": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0800721322.01.LZZZZZZZ.jpg",
@@ -3744,17 +3814,19 @@
     "isbn10": "1426890966"
   },
   "lirael-the-abhorsen-trilogy-by-garth-nix": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/lirael-the-abhorsen-trilogy-by-garth-nix.jpg",
+    "amazon": "https://www.amazon.com/dp/3404205227/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "3404205227",
+    "cover_source": "audit-2026-12-30"
   },
   "lit": {
-    "cover": "https://covers.openlibrary.org/b/id/6945174-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1433522284/?tag=bookgateway02-20",
+    "cover": "/assets/covers/lit.jpg",
+    "amazon": "https://www.amazon.com/dp/1433522268/?tag=bookgateway02-20",
     "isbn13": "9781433522284",
-    "isbn10": "1433522284"
+    "isbn10": "1433522268",
+    "cover_source": "audit-2026-12-30"
   },
   "little-book-of-great-dates-by-smalley-and-smalley": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1589977726.01.LZZZZZZZ.jpg",
@@ -3849,18 +3921,20 @@
     "cover_source": "amazon_asin"
   },
   "louder-than-words": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/louder-than-words.jpg",
+    "amazon": "https://www.amazon.com/dp/B009POD2HA/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B009POD2HA"
   },
   "louise-loves-art-by-kelly-light": {
     "cover": "/assets/covers/louise-loves-art-by-kelly-light.jpg",
     "amazon": "https://www.amazon.com/dp/0062248170/?tag=bookgateway02-20",
     "isbn13": "9780062248176",
     "isbn10": "0062248170",
-    "cover_source": "local_trim"
+    "cover_source": "audit-2026-12-30"
   },
   "love-in-disguise": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1611734894.01.LZZZZZZZ.jpg",
@@ -3948,11 +4022,12 @@
     "cover_source": "amazon_asin"
   },
   "make-a-difference": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/make-a-difference.jpg",
+    "amazon": "https://www.amazon.com/dp/1400316006/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1400316006",
+    "cover_source": "audit-2026-12-30"
   },
   "male-factor": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1601421206.01.LZZZZZZZ.jpg",
@@ -3983,10 +4058,12 @@
     "cover_source": "amazon_asin"
   },
   "map-of-time": {
-    "cover": "https://covers.openlibrary.org/b/id/7026716-M.jpg",
-    "amazon": "https://www.amazon.com/dp/143916746X/?tag=bookgateway02-20",
+    "cover": "/assets/covers/map-of-time.jpg",
+    "amazon": "https://www.amazon.com/dp/B00N4IJ01K/?tag=bookgateway02-20",
     "isbn13": "9781439167465",
-    "isbn10": "143916746X"
+    "isbn10": "143916746X",
+    "cover_source": "audit-2026-12-30",
+    "asin": "B00N4IJ01K"
   },
   "map-of-true-places": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0007314558.01.LZZZZZZZ.jpg",
@@ -4024,11 +4101,12 @@
     "cover_source": "amazon_cdn"
   },
   "matched-by-ally-condie": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/matched-by-ally-condie.jpg",
+    "amazon": "https://www.amazon.com/dp/014241977X/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "014241977X",
+    "cover_source": "audit-2026-12-30"
   },
   "matched-gr": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0593324811.01.LZZZZZZZ.jpg",
@@ -4052,11 +4130,12 @@
     "cover_source": "amazon_cdn"
   },
   "mckenzies-montana-mystery": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/mckenzies-montana-mystery.jpg",
+    "amazon": "https://www.amazon.com/dp/1602602697/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1602602697",
+    "cover_source": "audit-2026-12-30"
   },
   "meet-the-bigfeet-by-sherry": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1407152025.01.LZZZZZZZ.jpg",
@@ -4107,10 +4186,12 @@
     "cover_source": "amazon_cdn"
   },
   "moms-night-out-by-goyer": {
-    "cover": "https://covers.openlibrary.org/b/id/9441598-L.jpg",
-    "amazon": "https://www.amazon.com/dp/1433684837/?tag=bookgateway02-20",
+    "cover": "/assets/covers/moms-night-out-by-goyer.jpg",
+    "amazon": "https://www.amazon.com/dp/B07L4CY25P/?tag=bookgateway02-20",
     "isbn13": "9781433684838",
-    "isbn10": "1433684837"
+    "isbn10": "1433684837",
+    "cover_source": "audit-2026-12-30",
+    "asin": "B07L4CY25P"
   },
   "moms-night-out-devotional-by-pomarolli": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1433684845.01.LZZZZZZZ.jpg",
@@ -4162,11 +4243,13 @@
     "cover_source": "amazon_cdn"
   },
   "much-ado-about-magic": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/much-ado-about-magic.jpg",
+    "amazon": "https://www.amazon.com/dp/B00HZ6P78C/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B00HZ6P78C"
   },
   "murder-simply-brewed-by-vannetta-chapman": {
     "cover": "https://covers.openlibrary.org/b/id/7805537-M.jpg",
@@ -4209,11 +4292,12 @@
     "cover_source": "amazon_asin"
   },
   "mystery-at-discovery-lake": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/mystery-at-discovery-lake.jpg",
+    "amazon": "https://www.amazon.com/dp/1602602670/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1602602670",
+    "cover_source": "audit-2026-12-30"
   },
   "named-by-god": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1414374011.01.LZZZZZZZ.jpg",
@@ -4265,11 +4349,12 @@
     "cover_source": "amazon_cdn"
   },
   "never-let-you-go": {
-    "cover": "https://images-na.ssl-images-amazon.com/images/P/1400316278.01.LZZZZZZZ.jpg",
-    "amazon": "https://www.amazon.com/dp/1400316278/?tag=bookgateway02-20",
+    "cover": "/assets/covers/never-let-you-go.jpg",
+    "amazon": "https://www.amazon.com/dp/B003I8VBL8/?tag=bookgateway02-20",
     "isbn13": "9781400316274",
     "isbn10": "1400316278",
-    "cover_source": "amazon_cdn"
+    "cover_source": "audit-2026-12-30",
+    "asin": "B003I8VBL8"
   },
   "never-say-never-by-lisa-wingate": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0764233033.01.LZZZZZZZ.jpg",
@@ -4349,11 +4434,12 @@
     "cover_source": "amazon_cdn"
   },
   "ninja-versus-pirate-featuring-zombies": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/ninja-versus-pirate-featuring-zombies.jpg",
+    "amazon": "https://www.amazon.com/dp/1926851587/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1926851587",
+    "cover_source": "audit-2026-12-30"
   },
   "niv-boys-bible": {
     "cover": "/assets/covers/niv-boys-bible.jpg",
@@ -4484,10 +4570,11 @@
     "cover_source": "amazon_cdn"
   },
   "once-an-arafat-man": {
-    "cover": "https://covers.openlibrary.org/b/id/5358238-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1414327528/?tag=bookgateway02-20",
+    "cover": "/assets/covers/once-an-arafat-man.jpg",
+    "amazon": "https://www.amazon.com/dp/1414334443/?tag=bookgateway02-20",
     "isbn13": "9781414327525",
-    "isbn10": "1414327528"
+    "isbn10": "1414334443",
+    "cover_source": "audit-2026-12-30"
   },
   "once-wicked-always-dead": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0984478701.01.LZZZZZZZ.jpg",
@@ -4532,10 +4619,11 @@
     "isbn10": null
   },
   "oops": {
-    "cover": "https://covers.openlibrary.org/b/id/8166729-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1414380127/?tag=bookgateway02-20",
+    "cover": "/assets/covers/oops.jpg",
+    "amazon": "https://www.amazon.com/dp/1414334559/?tag=bookgateway02-20",
     "isbn13": "9781414380124",
-    "isbn10": "1414380127"
+    "isbn10": "1414334559",
+    "cover_source": "audit-2026-12-30"
   },
   "original-sin-by-beth-mcmullen": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1401324215.01.LZZZZZZZ.jpg",
@@ -4552,11 +4640,12 @@
     "cover_source": "amazon_cdn"
   },
   "other-worlds-than-these": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/other-worlds-than-these.jpg",
+    "amazon": "https://www.amazon.com/dp/1597804339/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1597804339",
+    "cover_source": "audit-2026-12-30"
   },
   "out-of-a-far-country": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0307729362.01.LZZZZZZZ.jpg",
@@ -4587,10 +4676,12 @@
     "cover_source": "amazon_asin"
   },
   "oxblood-by-grant": {
-    "cover": "https://covers.openlibrary.org/b/id/14760260-L.jpg",
-    "amazon": "https://www.amazon.com/dp/1504018729/?tag=bookgateway02-20",
+    "cover": "/assets/covers/oxblood-by-grant.jpg",
+    "amazon": "https://www.amazon.com/dp/B08X4X8CY8/?tag=bookgateway02-20",
     "isbn13": "9781504018722",
-    "isbn10": "1504018729"
+    "isbn10": "1504018729",
+    "cover_source": "audit-2026-12-30",
+    "asin": "B08X4X8CY8"
   },
   "panga-online-death-and-axes-by-rowland": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/B0CQBFGTZY.01.LZZZZZZZ.jpg",
@@ -4711,11 +4802,12 @@
     "cover_source": "amazon_cdn"
   },
   "poison": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/poison.jpg",
+    "amazon": "https://www.amazon.com/dp/1423139933/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1423139933",
+    "cover_source": "audit-2026-12-30"
   },
   "postmarked-ever-after-by-mary-l-ball": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1500787957.01.LZZZZZZZ.jpg",
@@ -4730,11 +4822,11 @@
     "isbn10": "1596441089"
   },
   "prairie-song-by-mona-hodgson": {
-    "cover": "https://images-na.ssl-images-amazon.com/images/P/0307731162.01.LZZZZZZZ.jpg",
+    "cover": "/assets/covers/prairie-song-by-mona-hodgson.jpg",
     "amazon": "https://www.amazon.com/dp/0307731162/?tag=bookgateway02-20",
     "isbn13": "9780307731166",
     "isbn10": "0307731162",
-    "cover_source": "amazon_cdn"
+    "cover_source": "audit-2026-12-30"
   },
   "prepare-to-die": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1597804207.01.LZZZZZZZ.jpg",
@@ -4744,11 +4836,12 @@
     "cover_source": "amazon_cdn"
   },
   "prepare-to-die-2": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/prepare-to-die-2.jpg",
+    "amazon": "https://www.amazon.com/dp/1597804207/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1597804207",
+    "cover_source": "audit-2026-12-30"
   },
   "preview-invincible-universe-10": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/B00I9GV9I4.01.LZZZZZZZ.jpg",
@@ -4785,11 +4878,13 @@
     "cover_source": "amazon_asin"
   },
   "progeny1": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/progeny1.jpg",
+    "amazon": "https://www.amazon.com/dp/B004M8S7T2/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B004M8S7T2"
   },
   "project-hail-mary-by-weir": {
     "cover": "/assets/covers/project-hail-mary-by-weir.jpg",
@@ -4876,11 +4971,11 @@
     "cover_source": "amazon_cdn"
   },
   "ravens-ladder-by-jeffrey-overstreet": {
-    "cover": "https://images-na.ssl-images-amazon.com/images/P/1400074673.01.LZZZZZZZ.jpg",
+    "cover": "/assets/covers/ravens-ladder-by-jeffrey-overstreet.jpg",
     "amazon": "https://www.amazon.com/dp/1400074673/?tag=bookgateway02-20",
     "isbn13": "9781400074679",
     "isbn10": "1400074673",
-    "cover_source": "amazon_cdn"
+    "cover_source": "audit-2026-12-30"
   },
   "real-life-real-miracles": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0764210742.01.LZZZZZZZ.jpg",
@@ -4961,10 +5056,11 @@
   },
   "restless-in-the-grave": {
     "cover": "/assets/covers/restless-in-the-grave.jpg",
-    "amazon": "https://www.amazon.com/dp/1429950382/?tag=bookgateway02-20",
+    "amazon": "https://www.amazon.com/dp/B005GXOQGA/?tag=bookgateway02-20",
     "isbn13": "9781429950381",
     "isbn10": "1429950382",
-    "cover_source": "local_trim"
+    "cover_source": "audit-2026-12-30",
+    "asin": "B005GXOQGA"
   },
   "restoration": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0062065661.01.LZZZZZZZ.jpg",
@@ -5022,11 +5118,11 @@
     "cover_source": "amazon_cdn"
   },
   "review-chasing-francis": {
-    "cover": "https://images-na.ssl-images-amazon.com/images/P/1598598856.01.LZZZZZZZ.jpg",
-    "amazon": "https://www.amazon.com/dp/1598598856/?tag=bookgateway02-20",
+    "cover": "/assets/covers/review-chasing-francis.jpg",
+    "amazon": "https://www.amazon.com/dp/0310371910/?tag=bookgateway02-20",
     "isbn13": "9780310336709",
-    "isbn10": "1598598856",
-    "cover_source": "amazon_cdn"
+    "isbn10": "0310371910",
+    "cover_source": "audit-2026-12-30"
   },
   "review-eternal-on-the-water": {
     "cover": "https://covers.openlibrary.org/b/id/9064282-M.jpg",
@@ -5069,10 +5165,12 @@
     "cover_source": "amazon_cdn"
   },
   "review-saving-cicadas": {
-    "cover": "https://covers.openlibrary.org/b/id/7979643-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1418580988/?tag=bookgateway02-20",
+    "cover": "/assets/covers/review-saving-cicadas.jpg",
+    "amazon": "https://www.amazon.com/dp/B002WPFH5Y/?tag=bookgateway02-20",
     "isbn13": "9781418580988",
-    "isbn10": "1418580988"
+    "isbn10": "1418580988",
+    "cover_source": "audit-2026-12-30",
+    "asin": "B002WPFH5Y"
   },
   "review-sense-and-sensiblity-insight-edition": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/B008CGQM10.01.LZZZZZZZ.jpg",
@@ -5195,18 +5293,21 @@
     "cover_source": "amazon_cdn"
   },
   "sabriel-the-abhorsen-trilogy-by-garth-nix": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/sabriel-the-abhorsen-trilogy-by-garth-nix.jpg",
+    "amazon": "https://www.amazon.com/dp/B000127O10/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B000127O10"
   },
   "sacramento-surprise": {
-    "cover": null,
+    "cover": "/assets/covers/sacramento-surprise.jpg",
     "amazon": null,
-    "non_book": true,
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30"
   },
   "sally-sin2": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1401324215.01.LZZZZZZZ.jpg",
@@ -5292,13 +5393,6 @@
     "isbn10": "1601422873",
     "cover_source": "amazon_cdn"
   },
-  "shades-of-morning-by-marlo-schalesky-2": {
-    "cover": "https://images-na.ssl-images-amazon.com/images/P/1601422873.01.LZZZZZZZ.jpg",
-    "amazon": "https://www.amazon.com/dp/1601422873/?tag=bookgateway02-20",
-    "isbn13": "9781601422873",
-    "isbn10": "1601422873",
-    "cover_source": "amazon_cdn"
-  },
   "shadows-of-hope-by-daniels": {
     "cover": "https://covers.openlibrary.org/b/id/3035727-L.jpg",
     "amazon": "https://www.amazon.com/dp/1683225465/?tag=bookgateway02-20",
@@ -5313,11 +5407,12 @@
     "isbn10": null
   },
   "she-walks-in-beauty": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/she-walks-in-beauty.jpg",
+    "amazon": "https://www.amazon.com/dp/0764204335/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "0764204335",
+    "cover_source": "audit-2026-12-30"
   },
   "she-walks-in-beauty-2": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0764204335.01.LZZZZZZZ.jpg",
@@ -5362,11 +5457,12 @@
     "cover_source": "amazon_asin"
   },
   "sir-quinlan": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/sir-quinlan.jpg",
+    "amazon": "https://www.amazon.com/dp/1601421281/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1601421281",
+    "cover_source": "audit-2026-12-30"
   },
   "sir-quinlan-and-the-swords-of-valor": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1601421281.01.LZZZZZZZ.jpg",
@@ -5376,18 +5472,19 @@
     "cover_source": "amazon_cdn"
   },
   "sir-rowan": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/sir-rowan.jpg",
+    "amazon": "https://www.amazon.com/dp/160142129X/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "160142129X",
+    "cover_source": "audit-2026-12-30"
   },
   "sir-rowan-and-the-camerian-conquest": {
-    "cover": "https://images-na.ssl-images-amazon.com/images/P/160142129X.01.LZZZZZZZ.jpg",
+    "cover": "/assets/covers/sir-rowan-and-the-camerian-conquest.jpg",
     "amazon": "https://www.amazon.com/dp/160142129X/?tag=bookgateway02-20",
     "isbn13": "9781601421296",
     "isbn10": "160142129X",
-    "cover_source": "amazon_cdn"
+    "cover_source": "audit-2026-12-30"
   },
   "sisterhood-everlasting": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0679605096.01.LZZZZZZZ.jpg",
@@ -5418,11 +5515,12 @@
     "cover_source": "amazon_cdn"
   },
   "sketchy-behavior": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/sketchy-behavior.jpg",
+    "amazon": "https://www.amazon.com/dp/031072144X/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "031072144X",
+    "cover_source": "audit-2026-12-30"
   },
   "skid-the-too-tiny-tunnel-by-jeffery-stoddard": {
     "cover": "/assets/covers/skid-the-too-tiny-tunnel-by-jeffery-stoddard.jpg",
@@ -5432,17 +5530,21 @@
     "cover_source": "amazon_asin"
   },
   "skyfall": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/skyfall.jpg",
+    "amazon": "https://www.amazon.com/dp/B00P4VC4P4/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B00P4VC4P4"
   },
   "slender-reeds-gregory": {
-    "cover": "https://covers.openlibrary.org/b/id/6830792-L.jpg",
-    "amazon": "https://www.amazon.com/dp/1683222032/?tag=bookgateway02-20",
+    "cover": "/assets/covers/slender-reeds-gregory.jpg",
+    "amazon": "https://www.amazon.com/dp/B01FLE4YZ6/?tag=bookgateway02-20",
     "isbn13": "9781683222033",
-    "isbn10": "1683222032"
+    "isbn10": "1683222032",
+    "cover_source": "audit-2026-12-30",
+    "asin": "B01FLE4YZ6"
   },
   "sluagh-demon-of-the-night-by-darrell-case": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/149281542X.01.LZZZZZZZ.jpg",
@@ -5466,10 +5568,11 @@
     "cover_source": "amazon_cdn"
   },
   "solaris-by-lem": {
-    "cover": "https://covers.openlibrary.org/b/id/12313764-M.jpg",
-    "amazon": "https://www.amazon.com/dp/0425049884/?tag=bookgateway02-20",
+    "cover": "/assets/covers/solaris-by-lem.jpg",
+    "amazon": "https://www.amazon.com/dp/8415130090/?tag=bookgateway02-20",
     "isbn13": "9780425049884",
-    "isbn10": "0425049884"
+    "isbn10": "8415130090",
+    "cover_source": "audit-2026-12-30"
   },
   "soldiers-wife": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1408936429.01.LZZZZZZZ.jpg",
@@ -5493,10 +5596,11 @@
     "cover_source": "amazon_cdn"
   },
   "somewhere-to-belong-by-judith-miller": {
-    "cover": "https://covers.openlibrary.org/b/id/8279744-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1615239928/?tag=bookgateway02-20",
+    "cover": "/assets/covers/somewhere-to-belong-by-judith-miller.jpg",
+    "amazon": "https://www.amazon.com/dp/0764206427/?tag=bookgateway02-20",
     "isbn13": "9781615239924",
-    "isbn10": "1615239928"
+    "isbn10": "0764206427",
+    "cover_source": "audit-2026-12-30"
   },
   "somewhere-to-belong-by-judith-miller-2": {
     "cover": "https://covers.openlibrary.org/b/id/8279744-M.jpg",
@@ -5512,11 +5616,12 @@
     "cover_source": "amazon_cdn"
   },
   "soundless-by-mead": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/soundless-by-mead.jpg",
+    "amazon": "https://www.amazon.com/dp/1595147632/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1595147632",
+    "cover_source": "audit-2026-12-30"
   },
   "spaceheadz": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1847389678.01.LZZZZZZZ.jpg",
@@ -5651,11 +5756,13 @@
     "cover_source": "amazon_asin"
   },
   "stargazer": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/stargazer.jpg",
+    "amazon": "https://www.amazon.com/dp/B009NGBJ6G/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B009NGBJ6G"
   },
   "start-menu-new-game-by-play": {
     "cover": "/assets/covers/start-menu-new-game-by-play.jpg",
@@ -5674,11 +5781,12 @@
     "cover_source": "amazon_cdn_local"
   },
   "starters": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/starters.jpg",
+    "amazon": "https://www.amazon.com/dp/0385742487/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "0385742487",
+    "cover_source": "audit-2026-12-30"
   },
   "stay-on-the-wing-by-atamanov": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1515969347.01.LZZZZZZZ.jpg",
@@ -5754,11 +5862,11 @@
     "cover_source": "amazon_cdn"
   },
   "sunset-park": {
-    "cover": "https://images-na.ssl-images-amazon.com/images/P/0571258786.01.LZZZZZZZ.jpg",
-    "amazon": "https://www.amazon.com/dp/0571258786/?tag=bookgateway02-20",
+    "cover": "/assets/covers/sunset-park.jpg",
+    "amazon": "https://www.amazon.com/dp/2742799346/?tag=bookgateway02-20",
     "isbn13": "9780571258789",
-    "isbn10": "0571258786",
-    "cover_source": "amazon_cdn"
+    "isbn10": "2742799346",
+    "cover_source": "audit-2026-12-30"
   },
   "super-dragon": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0761458190.01.LZZZZZZZ.jpg",
@@ -5852,11 +5960,13 @@
     "cover_source": "amazon_cdn"
   },
   "tempestuous": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/tempestuous.jpg",
+    "amazon": "https://www.amazon.com/dp/B009POD4LE/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B009POD4LE"
   },
   "tenth-crusader": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0982598793.01.LZZZZZZZ.jpg",
@@ -5955,11 +6065,13 @@
     "cover_source": "amazon_cdn"
   },
   "the-battle-of-verril-the-book-of-deacon-3-by-joseph-lallo": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/the-battle-of-verril-the-book-of-deacon-3-by-joseph-lallo.jpg",
+    "amazon": "https://www.amazon.com/dp/B004QTOIJA/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B004QTOIJA"
   },
   "the-bible-as-improv": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/B0037B6R6A.01.LZZZZZZZ.jpg",
@@ -5969,11 +6081,12 @@
     "cover_source": "amazon_asin"
   },
   "the-biggest-story-by-deyoung-and-clark": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/the-biggest-story-by-deyoung-and-clark.jpg",
+    "amazon": "https://www.amazon.com/dp/1433542447/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1433542447",
+    "cover_source": "audit-2026-12-30"
   },
   "the-blood-of-angels-by-sinisalo": {
     "cover": "https://covers.openlibrary.org/b/id/8669840-M.jpg",
@@ -5989,17 +6102,20 @@
     "cover_source": "amazon_cdn"
   },
   "the-bones-of-you": {
-    "cover": "https://covers.openlibrary.org/b/id/10126250-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1444831003/?tag=bookgateway02-20",
+    "cover": "/assets/covers/the-bones-of-you.jpg",
+    "amazon": "https://www.amazon.com/dp/1617737666/?tag=bookgateway02-20",
     "isbn13": "9781444831009",
-    "isbn10": "1444831003"
+    "isbn10": "1617737666",
+    "cover_source": "audit-2026-12-30"
   },
   "the-book-of-deacon-by-joseph-lallo": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/the-book-of-deacon-by-joseph-lallo.jpg",
+    "amazon": "https://www.amazon.com/dp/B0036FTF4S/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B0036FTF4S"
   },
   "the-breath-of-dawn": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0764210424.01.LZZZZZZZ.jpg",
@@ -6084,10 +6200,12 @@
     "cover_source": "amazon_cdn"
   },
   "the-deavys-by-foster": {
-    "cover": "https://covers.openlibrary.org/b/id/10455110-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1504015878/?tag=bookgateway02-20",
+    "cover": "/assets/covers/the-deavys-by-foster.jpg",
+    "amazon": "https://www.amazon.com/dp/B00ZE975SC/?tag=bookgateway02-20",
     "isbn13": "9781504015875",
-    "isbn10": "1504015878"
+    "isbn10": "1504015878",
+    "cover_source": "audit-2026-12-30",
+    "asin": "B00ZE975SC"
   },
   "the-deposit-slip": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0764209868.01.LZZZZZZZ.jpg",
@@ -6104,10 +6222,11 @@
     "cover_source": "amazon_cdn"
   },
   "the-devotion-of-suspect-x": {
-    "cover": "https://covers.openlibrary.org/b/id/11312447-L.jpg",
-    "amazon": "https://www.amazon.com/dp/0792777468/?tag=bookgateway02-20",
+    "cover": "/assets/covers/the-devotion-of-suspect-x.jpg",
+    "amazon": "https://www.amazon.com/dp/1250002699/?tag=bookgateway02-20",
     "isbn13": "9780792777465",
-    "isbn10": "0792777468"
+    "isbn10": "1250002699",
+    "cover_source": "audit-2026-12-30"
   },
   "the-diviners-tale": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1848875703.01.LZZZZZZZ.jpg",
@@ -6129,12 +6248,6 @@
     "isbn13": null,
     "isbn10": "1414319487",
     "cover_source": "amazon_asin"
-  },
-  "the-dressmaker2": {
-    "cover": "https://covers.openlibrary.org/b/id/6608058-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1458795977/?tag=bookgateway02-20",
-    "isbn13": "9781458795977",
-    "isbn10": "1458795977"
   },
   "the-eastern-stars": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1594487502.01.LZZZZZZZ.jpg",
@@ -6179,11 +6292,11 @@
     "cover_source": "amazon_cdn"
   },
   "the-fall-of-the-governor": {
-    "cover": "https://images-na.ssl-images-amazon.com/images/P/1427229449.01.LZZZZZZZ.jpg",
-    "amazon": "https://www.amazon.com/dp/1427229449/?tag=bookgateway02-20",
+    "cover": "/assets/covers/the-fall-of-the-governor.jpg",
+    "amazon": "https://www.amazon.com/dp/1250073103/?tag=bookgateway02-20",
     "isbn13": "9781427229441",
-    "isbn10": "1427229449",
-    "cover_source": "amazon_cdn"
+    "isbn10": "1250073103",
+    "cover_source": "audit-2026-12-30"
   },
   "the-falling-away": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1595544542.01.LZZZZZZZ.jpg",
@@ -6207,16 +6320,18 @@
     "cover_source": "amazon_cdn"
   },
   "the-fiddler": {
-    "cover": "https://covers.openlibrary.org/b/id/7941602-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1620901048/?tag=bookgateway02-20",
+    "cover": "/assets/covers/the-fiddler.jpg",
+    "amazon": "https://www.amazon.com/dp/0764209779/?tag=bookgateway02-20",
     "isbn13": "9781620901045",
-    "isbn10": "1620901048"
+    "isbn10": "0764209779",
+    "cover_source": "audit-2026-12-30"
   },
   "the-fiddler-2": {
-    "cover": "https://covers.openlibrary.org/b/id/7941602-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1620901048/?tag=bookgateway02-20",
+    "cover": "/assets/covers/the-fiddler-2.jpg",
+    "amazon": "https://www.amazon.com/dp/0764209779/?tag=bookgateway02-20",
     "isbn13": "9781620901045",
-    "isbn10": "1620901048"
+    "isbn10": "0764209779",
+    "cover_source": "audit-2026-12-30"
   },
   "the-first-christmas-night-and-giveaway": {
     "cover": null,
@@ -6254,11 +6369,13 @@
     "cover_source": "amazon_cdn"
   },
   "the-girl-who-wouldnt-die": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/the-girl-who-wouldnt-die.jpg",
+    "amazon": "https://www.amazon.com/dp/B09DSV6X8B/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B09DSV6X8B"
   },
   "the-god-puzzle-by-ackerman": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1939183197.01.LZZZZZZZ.jpg",
@@ -6275,10 +6392,11 @@
     "cover_source": "amazon_cdn"
   },
   "the-gospel-according-to-lost": {
-    "cover": "https://covers.openlibrary.org/b/id/8256348-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1418583405/?tag=bookgateway02-20",
+    "cover": "/assets/covers/the-gospel-according-to-lost.jpg",
+    "amazon": "https://www.amazon.com/dp/0849920728/?tag=bookgateway02-20",
     "isbn13": "9781418583408",
-    "isbn10": "1418583405"
+    "isbn10": "0849920728",
+    "cover_source": "audit-2026-12-30"
   },
   "the-grace-effect": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1595554408.01.LZZZZZZZ.jpg",
@@ -6288,11 +6406,13 @@
     "cover_source": "amazon_cdn"
   },
   "the-great-convergence-the-book-of-deacon-volume-2-by-joseph-lallo": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/the-great-convergence-the-book-of-deacon-volume-2-by-joseph-lallo.jpg",
+    "amazon": "https://www.amazon.com/dp/B08XL9QWTP/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B08XL9QWTP"
   },
   "the-hardbinger": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0615871909.01.LZZZZZZZ.jpg",
@@ -6308,11 +6428,11 @@
     "isbn10": "0307729621"
   },
   "the-hawaiian-discovery-by-brunstett-and-brunstetter": {
-    "cover": "https://images-na.ssl-images-amazon.com/images/P/1631083732.01.LZZZZZZZ.jpg",
-    "amazon": "https://www.amazon.com/dp/1631083732/?tag=bookgateway02-20",
+    "cover": "/assets/covers/the-hawaiian-discovery-by-brunstett-and-brunstetter.jpg",
+    "amazon": "https://www.amazon.com/dp/1683224477/?tag=bookgateway02-20",
     "isbn13": "9781631083730",
-    "isbn10": "1631083732",
-    "cover_source": "amazon_cdn"
+    "isbn10": "1683224477",
+    "cover_source": "audit-2026-12-30"
   },
   "the-healers-touch-by-lori-copeland": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0736956530.01.LZZZZZZZ.jpg",
@@ -6356,10 +6476,11 @@
     "cover_source": "amazon_cdn"
   },
   "the-humming-room": {
-    "cover": "https://covers.openlibrary.org/b/id/9064147-M.jpg",
-    "amazon": "https://www.amazon.com/dp/0545494451/?tag=bookgateway02-20",
+    "cover": "/assets/covers/the-humming-room.jpg",
+    "amazon": "https://www.amazon.com/dp/1250016665/?tag=bookgateway02-20",
     "isbn13": "9780545494458",
-    "isbn10": "0545494451"
+    "isbn10": "1250016665",
+    "cover_source": "audit-2026-12-30"
   },
   "the-hunger-games": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0439023483.01.LZZZZZZZ.jpg",
@@ -6383,10 +6504,11 @@
     "cover_source": "amazon_cdn"
   },
   "the-innocents": {
-    "cover": "https://covers.openlibrary.org/b/id/10300614-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1554354366/?tag=bookgateway02-20",
+    "cover": "/assets/covers/the-innocents.jpg",
+    "amazon": "https://www.amazon.com/dp/1401341810/?tag=bookgateway02-20",
     "isbn13": "9781554354368",
-    "isbn10": "1554354366"
+    "isbn10": "1401341810",
+    "cover_source": "audit-2026-12-30"
   },
   "the-intercept": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0062068490.01.LZZZZZZZ.jpg",
@@ -6656,19 +6778,13 @@
   },
   "the-secret-life-of-a-fool": {
     "cover": "/assets/covers/the-secret-life-of-a-fool.jpg",
-    "amazon": "https://www.amazon.com/dp/1617950386/?tag=bookgateway02-20",
+    "amazon": "https://www.amazon.com/dp/B07NVJQ7ZG/?tag=bookgateway02-20",
     "isbn13": "9781617950384",
     "isbn10": "1617950386",
-    "cover_source": "local_trim"
+    "cover_source": "audit-2026-12-30",
+    "asin": "B07NVJQ7ZG"
   },
   "the-secret-of-indigo-moon-by-g-p-taylor": {
-    "cover": "https://images-na.ssl-images-amazon.com/images/P/1414319487.01.LZZZZZZZ.jpg",
-    "amazon": "https://www.amazon.com/dp/1414319487/?tag=bookgateway02-20",
-    "isbn13": "9781414319483",
-    "isbn10": "1414319487",
-    "cover_source": "amazon_cdn"
-  },
-  "the-secret-of-indigo-moon-by-g-p-taylor-2": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1414319487.01.LZZZZZZZ.jpg",
     "amazon": "https://www.amazon.com/dp/1414319487/?tag=bookgateway02-20",
     "isbn13": "9781414319483",
@@ -6704,11 +6820,13 @@
     "cover_source": "amazon_cdn"
   },
   "the-silvered": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/the-silvered.jpg",
+    "amazon": "https://www.amazon.com/dp/B07TLF1QHM/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B07TLF1QHM"
   },
   "the-solace-of-water-by-younts": {
     "cover": "https://covers.openlibrary.org/b/id/9185920-M.jpg",
@@ -6856,10 +6974,12 @@
     "cover_source": "amazon_cdn"
   },
   "the-unholy": {
-    "cover": "https://covers.openlibrary.org/b/id/8110040-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1459233115/?tag=bookgateway02-20",
+    "cover": "/assets/covers/the-unholy.jpg",
+    "amazon": "https://www.amazon.com/dp/B008EPMTKW/?tag=bookgateway02-20",
     "isbn13": "9781459233119",
-    "isbn10": "1459233115"
+    "isbn10": "1459233115",
+    "cover_source": "audit-2026-12-30",
+    "asin": "B008EPMTKW"
   },
   "the-unmaking-by-nordeman": {
     "cover": null,
@@ -6897,18 +7017,20 @@
     "cover_source": "amazon_cdn"
   },
   "the-voice-revised-and-updated": {
-    "cover": "https://images-na.ssl-images-amazon.com/images/P/B003GAMZMC.01.LZZZZZZZ.jpg",
-    "amazon": "https://www.amazon.com/dp/B003GAMZMC/?tag=bookgateway02-20",
+    "cover": "/assets/covers/the-voice-revised-and-updated.jpg",
+    "amazon": "https://www.amazon.com/dp/B00B2SKIM4/?tag=bookgateway02-20",
     "isbn13": null,
     "isbn10": null,
-    "cover_source": "amazon_asin"
+    "cover_source": "audit-2026-12-30",
+    "asin": "B00B2SKIM4"
   },
   "the-voyage-of-lucy-p-simmons": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/the-voyage-of-lucy-p-simmons.jpg",
+    "amazon": "https://www.amazon.com/dp/0062119796/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "0062119796",
+    "cover_source": "audit-2026-12-30"
   },
   "the-war-room-by-tristar-and-faithstep-films": {
     "cover": "/assets/covers/the-war-room-by-tristar-and-faithstep-films.jpg",
@@ -6946,11 +7068,12 @@
     "cover_source": "amazon_cdn"
   },
   "the-woodcutter-by-kate-danley": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/the-woodcutter-by-kate-danley.jpg",
+    "amazon": "https://www.amazon.com/dp/1612185401/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "1612185401",
+    "cover_source": "audit-2026-12-30"
   },
   "then-everything-changed": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/0425245330.01.LZZZZZZZ.jpg",
@@ -7079,11 +7202,12 @@
     "cover_source": "amazon_asin"
   },
   "transcendence": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/transcendence.jpg",
+    "amazon": "https://www.amazon.com/dp/0802723705/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "0802723705",
+    "cover_source": "audit-2026-12-30"
   },
   "travelers-rest": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1611734428.01.LZZZZZZZ.jpg",
@@ -7256,16 +7380,18 @@
     "cover_source": "amazon_cdn"
   },
   "unstoppable": {
-    "cover": "https://covers.openlibrary.org/b/id/10245739-M.jpg",
-    "amazon": "https://www.amazon.com/dp/0307730905/?tag=bookgateway02-20",
+    "cover": "/assets/covers/unstoppable.jpg",
+    "amazon": "https://www.amazon.com/dp/0307730891/?tag=bookgateway02-20",
     "isbn13": "9780307730909",
-    "isbn10": "0307730905"
+    "isbn10": "0307730891",
+    "cover_source": "audit-2026-12-30"
   },
   "unveiling-the-kings-of-israel": {
-    "cover": "https://covers.openlibrary.org/b/id/7137679-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1614582181/?tag=bookgateway02-20",
+    "cover": "/assets/covers/unveiling-the-kings-of-israel.jpg",
+    "amazon": "https://www.amazon.com/dp/089051609X/?tag=bookgateway02-20",
     "isbn13": "9781614582182",
-    "isbn10": "1614582181"
+    "isbn10": "089051609X",
+    "cover_source": "audit-2026-12-30"
   },
   "up-from-slavery-by-washington": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1986098699.01.LZZZZZZZ.jpg",
@@ -7331,11 +7457,13 @@
     "cover_source": "amazon_cdn"
   },
   "vip-by-manic-drive": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/vip-by-manic-drive.jpg",
+    "amazon": "https://www.amazon.com/dp/B07FKRT81M/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B07FKRT81M"
   },
   "visions-of-the-coming-days-by-sanford": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/080079530X.01.LZZZZZZZ.jpg",
@@ -7366,10 +7494,10 @@
   },
   "walking-dead": {
     "cover": "/assets/covers/walking-dead.jpg",
-    "amazon": "https://www.amazon.com/dp/1466882891/?tag=bookgateway02-20",
+    "amazon": "https://www.amazon.com/dp/1250008395/?tag=bookgateway02-20",
     "isbn13": "9781466882898",
-    "isbn10": "1466882891",
-    "cover_source": "amazon_cdn"
+    "isbn10": "1250008395",
+    "cover_source": "audit-2026-12-30"
   },
   "walking-dead-vol-18": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1607066874.01.LZZZZZZZ.jpg",
@@ -7379,11 +7507,13 @@
     "cover_source": "amazon_cdn"
   },
   "walking-ghost-phase": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/walking-ghost-phase.jpg",
+    "amazon": "https://www.amazon.com/dp/B006MNG12K/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B006MNG12K"
   },
   "warlord": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1441891285.01.LZZZZZZZ.jpg",
@@ -7393,11 +7523,12 @@
     "cover_source": "amazon_cdn"
   },
   "waterfall": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/waterfall.jpg",
+    "amazon": "https://www.amazon.com/dp/386827359X/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": "386827359X",
+    "cover_source": "audit-2026-12-30"
   },
   "wayward-saints": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1401342744.01.LZZZZZZZ.jpg",
@@ -7461,10 +7592,11 @@
     "cover_source": "amazon_cdn"
   },
   "where-lilacs-still-bloom": {
-    "cover": "https://covers.openlibrary.org/b/id/12179763-M.jpg",
-    "amazon": "https://www.amazon.com/dp/0307729427/?tag=bookgateway02-20",
+    "cover": "/assets/covers/where-lilacs-still-bloom.jpg",
+    "amazon": "https://www.amazon.com/dp/1400074304/?tag=bookgateway02-20",
     "isbn13": "9780307729422",
-    "isbn10": "0307729427"
+    "isbn10": "1400074304",
+    "cover_source": "audit-2026-12-30"
   },
   "why-evil": {
     "cover": "/assets/covers/why-evil.jpg",
@@ -7567,11 +7699,13 @@
     "media_kind": "event"
   },
   "wolf-gift": {
-    "cover": null,
-    "amazon": null,
-    "non_book": true,
+    "cover": "/assets/covers/wolf-gift.jpg",
+    "amazon": "https://www.amazon.com/dp/B01FKSTG7O/?tag=bookgateway02-20",
+    "non_book": false,
     "isbn13": null,
-    "isbn10": null
+    "isbn10": null,
+    "cover_source": "audit-2026-12-30",
+    "asin": "B01FKSTG7O"
   },
   "wolves-by-molles": {
     "cover": "https://images-na.ssl-images-amazon.com/images/P/1504725913.01.LZZZZZZZ.jpg",
@@ -7616,10 +7750,11 @@
     "cover_source": "amazon_cdn"
   },
   "yes-chef": {
-    "cover": "https://covers.openlibrary.org/b/id/7263727-M.jpg",
-    "amazon": "https://www.amazon.com/dp/1299071252/?tag=bookgateway02-20",
+    "cover": "/assets/covers/yes-chef.jpg",
+    "amazon": "https://www.amazon.com/dp/0385342616/?tag=bookgateway02-20",
     "isbn13": "9781299071254",
-    "isbn10": "1299071252"
+    "isbn10": "0385342616",
+    "cover_source": "audit-2026-12-30"
   },
   "you-cant-sit-with-us-by-nancy-rue": {
     "cover": "https://covers.openlibrary.org/b/id/13451420-L.jpg",
